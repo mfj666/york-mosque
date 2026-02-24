@@ -1,0 +1,225 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Visit Us"
+  description="Plan your visit to York Mosque & Islamic Centre — getting here, parking, opening hours and visitor information."
+>
+
+  <section class="bg-[#5C3D2E] text-white py-16 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+      <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Welcome</p>
+      <h1 class="playfair text-4xl md:text-5xl font-bold mb-4">Visit York Mosque</h1>
+      <div class="h-0.5 w-12 bg-[#C49A2A] mx-auto mb-4"></div>
+      <p class="text-[#D4BC9A] max-w-2xl mx-auto text-lg">
+        Everyone is welcome at York Mosque — whether you are coming to pray, learn or simply curious about our community.
+      </p>
+    </div>
+  </section>
+
+  <div class="w-full h-48 md:h-72 overflow-hidden">
+    <img src="/images/mosque-exterior.jpg" alt="York Mosque exterior" class="w-full h-full object-cover object-center" />
+  </div>
+
+  <section class="py-16 px-4 bg-white">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+      <div class="bg-[#F5F0E8] rounded-xl p-8 border border-gray-100">
+        <h2 class="playfair text-2xl font-bold text-[#5C3D2E] mb-3">Getting Here</h2>
+        <div class="h-0.5 w-10 bg-[#C49A2A] mb-6"></div>
+        <ul class="space-y-4 text-sm text-gray-600">
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">📍</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">Address</p>
+              <p>Bull Lane, York, YO10 3EN</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">🚗</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">By Car</p>
+              <p>Bull Lane is off Lawrence Street, close to the city centre. Postcode YO10 3EN for sat nav.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">🚌</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">By Bus</p>
+              <p>Several bus routes serve Lawrence Street. Check First York for current timetables.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">🚶</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">On Foot</p>
+              <p>A short walk from York city centre — approximately 15 minutes from the Shambles.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bg-[#F5F0E8] rounded-xl p-8 border border-gray-100">
+        <h2 class="playfair text-2xl font-bold text-[#5C3D2E] mb-3">Parking</h2>
+        <div class="h-0.5 w-10 bg-[#C49A2A] mb-6"></div>
+        <ul class="space-y-4 text-sm text-gray-600">
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">🅿️</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">Mosque Car Park</p>
+              <p>A car park is available at the mosque. Please note it closes at the start of Jumu'ah on Fridays unless already full.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">🛒</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">Lidl Car Park</p>
+              <p>Alternative parking available at Lidl on Lawrence Street — maximum 2 hours.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">🚌</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">Park and Ride</p>
+              <p>Hull Road Park and Ride is a convenient option, especially on Fridays during Jumu'ah.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] text-lg mt-0.5 flex-shrink-0">⚠️</span>
+            <div>
+              <p class="font-semibold text-[#5C3D2E]">Jumu'ah Fridays</p>
+              <p>The mosque car park closes at the start of Jumu'ah. Please use Lidl or Park and Ride on Fridays.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-[#F5F0E8]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Opening Hours</p>
+        <h2 id="opening-hours-heading" class="playfair text-3xl font-bold text-[#5C3D2E] mb-3">When We Are Open</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="max-w-2xl mx-auto">
+        <table class="w-full border-collapse rounded-xl overflow-hidden shadow-sm" aria-labelledby="opening-hours-heading">
+          <thead>
+            <tr class="bg-[#5C3D2E] text-white">
+              <th scope="col" class="text-left px-8 py-5 text-sm font-semibold uppercase tracking-wider w-1/2">Prayer</th>
+              <th scope="col" class="text-right px-8 py-5 text-sm font-semibold uppercase tracking-wider w-1/2">Availability</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="bg-white border-b border-gray-100">
+              <td class="px-8 py-5 text-sm font-medium" style="color: #5C3D2E;">Fajr</td>
+              <td class="px-8 py-5 text-sm text-gray-600 text-right">Open before Fajr</td>
+            </tr>
+            <tr class="bg-white border-b border-gray-100">
+              <td class="px-8 py-5 text-sm font-medium" style="color: #5C3D2E;">Dhuhr</td>
+              <td class="px-8 py-5 text-sm text-gray-600 text-right">Open for all daily prayers</td>
+            </tr>
+            <tr class="bg-white border-b border-gray-100">
+              <td class="px-8 py-5 text-sm font-medium" style="color: #5C3D2E;">Asr</td>
+              <td class="px-8 py-5 text-sm text-gray-600 text-right">Open for all daily prayers</td>
+            </tr>
+            <tr class="bg-white border-b border-gray-100">
+              <td class="px-8 py-5 text-sm font-medium" style="color: #5C3D2E;">Maghrib</td>
+              <td class="px-8 py-5 text-sm text-gray-600 text-right">Open for all daily prayers</td>
+            </tr>
+            <tr class="bg-white border-b border-gray-100">
+              <td class="px-8 py-5 text-sm font-medium" style="color: #5C3D2E;">Isha</td>
+              <td class="px-8 py-5 text-sm text-gray-600 text-right">Open for all daily prayers</td>
+            </tr>
+            <tr class="bg-[#F5F0E8] border-b border-gray-100">
+              <td class="px-8 py-5 text-sm" style="color: #5C3D2E;">
+                <span class="font-medium">Jumu'ah</span>
+                <br />
+                <span class="text-xs text-gray-500 font-normal">Friday congregational prayer</span>
+              </td>
+              <td class="px-8 py-5 text-sm font-medium text-right align-top" style="color: #5C3D2E;">Begins 12:30 PM</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="text-xs text-gray-500 mt-4 px-2">
+          During Madrassah sessions (Saturday 10AM–2PM, Monday and Tuesday 5:30–7:30PM), front doors are locked 15 minutes after the session starts and remain closed until 10 minutes before Dhuhr.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Visitor Guide</p>
+        <h2 class="playfair text-3xl font-bold text-[#5C3D2E] mb-3">What to Expect</h2>
+        <div class="gold-divider centered"></div>
+        <p class="text-gray-500 text-sm max-w-xl mx-auto">Whether you are visiting for the first time or are a regular worshipper, here is everything you need to know.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+        <div class="bg-[#F5F0E8] rounded-xl p-8 border border-gray-100">
+          <h3 class="playfair text-lg font-bold text-[#5C3D2E] mb-4">For Non-Muslim Visitors</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>You are warmly welcome — please feel free to visit during open hours</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Please dress modestly — shoulders and knees covered</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Remove shoes before entering the prayer hall</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Head covering is recommended for women visitors</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Please speak quietly inside the mosque</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Feel free to ask staff any questions — we are happy to help</span></li>
+          </ul>
+        </div>
+        <div class="bg-[#F5F0E8] rounded-xl p-8 border border-gray-100">
+          <h3 class="playfair text-lg font-bold text-[#5C3D2E] mb-4">For New Muslims</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>York Mosque is a welcoming and inclusive community</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Wudhu facilities are available for brothers and sisters</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Separate prayer areas for brothers and sisters</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Do not hesitate to approach any member of staff for help</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Study circles and halaqahs are open to all levels</span></li>
+            <li class="flex items-start gap-2"><span class="text-[#C49A2A] mt-0.5 flex-shrink-0">•</span><span>Contact us to arrange a meeting with the Imam</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-[#D4BC9A]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-8">
+        <p class="text-[#5C3D2E] text-sm font-semibold uppercase tracking-widest mb-2">Find Us</p>
+        <h2 class="playfair text-3xl font-bold text-[#5C3D2E] mb-3">Map</h2>
+        <div class="h-0.5 w-12 bg-[#5C3D2E] mx-auto mb-4"></div>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-sm border border-gray-100 max-w-4xl mx-auto">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2472.951542948008!2d-1.0661377877220775!3d53.9562086288028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487931b669fba695%3A0x853136f01336fffb!2sYork%20Mosque!5e1!3m2!1sen!2suk!4v1771943320137!5m2!1sen!2suk"
+          width="100%"
+          height="400"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="York Mosque location map">
+        </iframe>
+      </div>
+      <p class="text-center text-[#5C3D2E] text-xs mt-3 opacity-75">Bull Lane, York, YO10 3EN</p>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-[#5C3D2E] text-white text-center">
+    <div class="max-w-2xl mx-auto">
+      <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-3">You Are Welcome</p>
+      <h2 class="playfair text-3xl md:text-4xl font-bold mb-4">Come and See Us</h2>
+      <div class="h-0.5 w-12 bg-[#C49A2A] mx-auto mb-6"></div>
+      <p class="text-[#D4BC9A] leading-relaxed mb-8">
+        Have a question before you visit? Get in touch and we will be happy to help.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/contact" class="btn-gold">Contact Us</a>
+        <a href="/prayer-times" class="border border-white text-white px-7 py-3 rounded-md font-semibold hover:bg-white hover:text-[#5C3D2E] transition-colors duration-200">Prayer Times</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

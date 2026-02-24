@@ -1,0 +1,147 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PrayerTimes from "../components/PrayerTimes.astro";
+---
+
+<BaseLayout
+  title="Prayer Times"
+  description="Daily prayer times for York Mosque & Islamic Centre. Accurate Adhan and Jama'at times for York."
+>
+
+  <section class="bg-[#5C3D2E] text-white py-12 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+      <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Salah Times</p>
+      <h1 class="playfair text-4xl md:text-5xl font-bold mb-4">Prayer Times</h1>
+      <div class="h-0.5 w-12 bg-[#C49A2A] mx-auto mb-4"></div>
+      <p class="text-[#D4BC9A] max-w-xl mx-auto">
+        Daily Adhan and Jama'at times for York Mosque & Islamic Centre. Use the arrows to view times for any day of the year.
+      </p>
+    </div>
+  </section>
+
+  <PrayerTimes />
+
+  <section class="py-12 px-4 bg-white">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <div class="bg-[#F5F0E8] rounded-xl p-8 border border-gray-100">
+        <h2 class="playfair text-2xl font-bold text-[#5C3D2E] mb-3">Jumu'ah — Friday Prayer</h2>
+        <div class="h-0.5 w-10 bg-[#C49A2A] mb-4"></div>
+        <ul class="space-y-3 text-gray-600 text-sm">
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">🕌</span>
+            <span>Jumu'ah begins at <strong class="text-[#5C3D2E]">12:30 PM</strong> and lasts approximately 30 minutes</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">🚗</span>
+            <span>The car park <strong class="text-[#5C3D2E]">closes at the start of Jumu'ah</strong> unless already full</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">🅿️</span>
+            <span>Alternative parking: <strong class="text-[#5C3D2E]">Lidl</strong> (2hr max) or <strong class="text-[#5C3D2E]">Park & Ride</strong> (Hull Road)</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">📍</span>
+            <span>Bull Lane, York, YO10 3EN</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bg-[#F5F0E8] rounded-xl p-8 border border-gray-100">
+        <h2 class="playfair text-2xl font-bold text-[#5C3D2E] mb-3">Madrassah Notice</h2>
+        <div class="h-0.5 w-10 bg-[#C49A2A] mb-4"></div>
+        <ul class="space-y-3 text-gray-600 text-sm">
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">📚</span>
+            <span>During Madrassah sessions, <strong class="text-[#5C3D2E]">front doors are locked 15 minutes after the start time</strong> and remain closed until 10 minutes before Dhuhr</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">📅</span>
+            <span>Madrassah runs <strong class="text-[#5C3D2E]">Saturday 10AM–2PM</strong> and <strong class="text-[#5C3D2E]">Monday & Tuesday 5:30–7:30PM</strong></span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-[#C49A2A] font-bold mt-0.5">🏫</span>
+            <span>We kindly request visitors avoid coming during Madrassah times to avoid disrupting teaching</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="py-12 px-4 bg-[#F5F0E8]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-8">
+        <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Download</p>
+        <h2 class="playfair text-3xl font-bold text-[#5C3D2E] mb-3">Monthly Timetables</h2>
+        <div class="gold-divider centered"></div>
+        <p class="text-gray-500 text-sm">Download and print the full monthly prayer timetable</p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        <a href="/downloads/jan-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">January 2026</span>
+        </a>
+        <a href="/downloads/feb-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">February 2026</span>
+        </a>
+        <a href="/downloads/ramadan-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">🌙</span>
+          <span class="text-xs font-semibold text-[#5C3D2E]">Ramadan 2026</span>
+        </a>
+        <a href="/downloads/mar-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">March 2026</span>
+        </a>
+        <a href="/downloads/apr-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">April 2026</span>
+        </a>
+        <a href="/downloads/may-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">May 2026</span>
+        </a>
+        <a href="/downloads/jun-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">June 2026</span>
+        </a>
+        <a href="/downloads/jul-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">July 2026</span>
+        </a>
+        <a href="/downloads/aug-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">August 2026</span>
+        </a>
+        <a href="/downloads/sep-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">September 2026</span>
+        </a>
+        <a href="/downloads/oct-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">October 2026</span>
+        </a>
+        <a href="/downloads/nov-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">November 2026</span>
+        </a>
+        <a href="/downloads/dec-2026.pdf" target="_blank" class="flex flex-col items-center gap-2 bg-white rounded-xl p-4 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200 text-center group">
+          <span class="text-2xl">📄</span>
+          <span class="text-xs font-semibold text-gray-700 group-hover:text-[#5C3D2E]">December 2026</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12 px-4 bg-[#5C3D2E] text-white text-center">
+    <div class="max-w-xl mx-auto">
+      <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-3">You Are Welcome</p>
+      <h2 class="playfair text-3xl font-bold mb-4">Come and Join Us</h2>
+      <div class="h-0.5 w-12 bg-[#C49A2A] mx-auto mb-6"></div>
+      <p class="text-[#D4BC9A] mb-8">Everyone is welcome to join us for prayer at York Mosque. Come as you are.</p>
+      <a href="/visit" class="btn-gold">Plan Your Visit</a>
+    </div>
+  </section>
+
+</BaseLayout>

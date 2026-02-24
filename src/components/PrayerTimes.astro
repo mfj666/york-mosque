@@ -1,0 +1,263 @@
+---
+---
+
+<div id="prayer-widget" class="bg-[#5C3D2E] text-white py-6 px-4">
+  <div class="max-w-7xl mx-auto">
+
+    <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-2">
+      <div class="flex items-center gap-4">
+        <button id="prev-day" aria-label="Previous day"
+          class="w-8 h-8 flex-shrink-0 rounded-full bg-[#7A4A30] hover:bg-[#C49A2A] transition-colors duration-200 flex items-center justify-center text-white font-bold text-lg">
+          ‹
+        </button>
+        <div class="text-center w-64">
+          <h2 class="playfair text-xl font-semibold">Prayer Times</h2>
+          <p id="prayer-date" class="text-[#D4BC9A] text-sm mt-0.5">Loading...</p>
+          <p id="today-badge" class="text-[#C49A2A] text-xs font-semibold mt-0.5">&nbsp;</p>
+        </div>
+        <button id="next-day" aria-label="Next day"
+          class="w-8 h-8 flex-shrink-0 rounded-full bg-[#7A4A30] hover:bg-[#C49A2A] transition-colors duration-200 flex items-center justify-center text-white font-bold text-lg">
+          ›
+        </button>
+      </div>
+
+      <div id="countdown-block" class="text-right">
+        <p class="text-[#D4BC9A] text-xs uppercase tracking-wider">Next Prayer</p>
+        <p id="next-prayer" class="text-[#C49A2A] font-semibold text-lg">Loading...</p>
+        <p id="next-prayer-countdown" class="text-[#D4BC9A] text-sm">--:--:--</p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-3 md:grid-cols-6 gap-3" id="prayer-grid">
+
+      <div class="prayer-card bg-[#7A4A30] rounded-lg p-3 text-center transition-all duration-300" data-prayer="fajr">
+        <p class="card-label text-[#D4BC9A] text-xs uppercase tracking-wider mb-1">Fajr</p>
+        <p class="prayer-time text-white font-semibold text-base">--:--</p>
+        <p class="prayer-jamaat text-[#C49A2A] text-xs mt-1">--:--</p>
+      </div>
+
+      <div class="prayer-card bg-[#7A4A30] rounded-lg p-3 text-center transition-all duration-300" data-prayer="sunrise">
+        <p class="card-label text-[#D4BC9A] text-xs uppercase tracking-wider mb-1">Sunrise</p>
+        <p class="prayer-time text-white font-semibold text-base">--:--</p>
+        <p class="prayer-jamaat text-xs mt-1 opacity-0">—</p>
+      </div>
+
+      <div class="prayer-card bg-[#7A4A30] rounded-lg p-3 text-center transition-all duration-300" data-prayer="dhuhr">
+        <p class="card-label text-[#D4BC9A] text-xs uppercase tracking-wider mb-1">Dhuhr</p>
+        <p class="prayer-time text-white font-semibold text-base">--:--</p>
+        <p class="prayer-jamaat text-[#C49A2A] text-xs mt-1">--:--</p>
+      </div>
+
+      <div class="prayer-card bg-[#7A4A30] rounded-lg p-3 text-center transition-all duration-300" data-prayer="asr">
+        <p class="card-label text-[#D4BC9A] text-xs uppercase tracking-wider mb-1">Asr</p>
+        <p class="prayer-time text-white font-semibold text-base">--:--</p>
+        <p class="prayer-jamaat text-[#C49A2A] text-xs mt-1">--:--</p>
+      </div>
+
+      <div class="prayer-card bg-[#7A4A30] rounded-lg p-3 text-center transition-all duration-300" data-prayer="maghrib">
+        <p class="card-label text-[#D4BC9A] text-xs uppercase tracking-wider mb-1">Maghrib</p>
+        <p class="prayer-time text-white font-semibold text-base">--:--</p>
+        <p class="prayer-jamaat text-[#C49A2A] text-xs mt-1">--:--</p>
+      </div>
+
+      <div class="prayer-card bg-[#7A4A30] rounded-lg p-3 text-center transition-all duration-300" data-prayer="isha">
+        <p class="card-label text-[#D4BC9A] text-xs uppercase tracking-wider mb-1">Isha</p>
+        <p class="prayer-time text-white font-semibold text-base">--:--</p>
+        <p class="prayer-jamaat text-[#C49A2A] text-xs mt-1">--:--</p>
+      </div>
+
+    </div>
+
+    <div class="mt-4 text-center text-[#D4BC9A] text-xs">
+      🕌 Jumu'ah (Friday Prayer) begins at <span class="text-[#C49A2A] font-semibold">12:30 PM</span>
+      &nbsp;|&nbsp;
+      <a href="/prayer-times" class="underline hover:text-white transition-colors">Full timetable →</a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  const PRAYERS = ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"];
+
+  let prayerData: Record<string, any> = {};
+  let currentDate = new Date();
+  let todayDate = new Date();
+  let countdownInterval: ReturnType<typeof setInterval> | null = null;
+
+  function dateKey(d: Date): string {
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function formatDisplayDate(d: Date): string {
+    return d.toLocaleDateString("en-GB", {
+      weekday: "long", day: "numeric", month: "long", year: "numeric"
+    });
+  }
+
+  function isToday(d: Date): boolean {
+    return dateKey(d) === dateKey(todayDate);
+  }
+
+  function timeToMinutes(timeStr: string): number {
+    if (!timeStr) return 0;
+    const [time, ampm] = timeStr.split(" ");
+    const [h, m] = time.split(":").map(Number);
+    let hours = h;
+    if (ampm === "PM" && h !== 12) hours += 12;
+    if (ampm === "AM" && h === 12) hours = 0;
+    return hours * 60 + m;
+  }
+
+  function resetCards() {
+    document.querySelectorAll(".prayer-card").forEach((card) => {
+      card.classList.remove("bg-[#C49A2A]", "scale-105");
+      card.classList.add("bg-[#7A4A30]");
+      const labelEl = card.querySelector(".card-label");
+      if (labelEl) { labelEl.classList.remove("text-[#5C3D2E]"); labelEl.classList.add("text-[#D4BC9A]"); }
+      const timeEl = card.querySelector(".prayer-time");
+      if (timeEl) { timeEl.classList.remove("text-[#5C3D2E]"); timeEl.classList.add("text-white"); }
+      const jamaatEl = card.querySelector(".prayer-jamaat");
+      if (jamaatEl) { jamaatEl.classList.remove("text-[#5C3D2E]"); jamaatEl.classList.add("text-[#C49A2A]"); }
+    });
+  }
+
+  function renderDay(d: Date) {
+    const key = dateKey(d);
+    const data = prayerData[key];
+
+    const dateEl = document.getElementById("prayer-date");
+    if (dateEl) dateEl.textContent = formatDisplayDate(d);
+
+    const badge = document.getElementById("today-badge");
+    if (badge) badge.textContent = isToday(d) ? "Today" : "";
+
+    const countdownBlock = document.getElementById("countdown-block");
+    if (countdownBlock) countdownBlock.style.display = isToday(d) ? "block" : "none";
+
+    if (!data) {
+      PRAYERS.forEach((name) => {
+        const card = document.querySelector(`[data-prayer="${name}"]`);
+        if (!card) return;
+        const timeEl = card.querySelector(".prayer-time");
+        const jamaatEl = card.querySelector(".prayer-jamaat");
+        if (timeEl) timeEl.textContent = "N/A";
+        if (jamaatEl) jamaatEl.textContent = "";
+      });
+      return;
+    }
+
+    resetCards();
+
+    PRAYERS.forEach((name) => {
+      const card = document.querySelector(`[data-prayer="${name}"]`);
+      if (!card) return;
+      const timeEl = card.querySelector(".prayer-time");
+      const jamaatEl = card.querySelector(".prayer-jamaat");
+      const prayerInfo = data[name];
+      if (!prayerInfo) return;
+      if (timeEl) timeEl.textContent = prayerInfo.begins || "--:--";
+      if (jamaatEl) jamaatEl.textContent = prayerInfo.jamaat ? `Jamaat ${prayerInfo.jamaat}` : "";
+    });
+
+    if (isToday(d)) highlightNextPrayer(data);
+  }
+
+  function highlightNextPrayer(data: Record<string, any>) {
+    const now = new Date();
+    const currentMinutes = now.getHours() * 60 + now.getMinutes();
+
+    const prayers = PRAYERS.filter(n => n !== "sunrise").map((name) => ({
+      name,
+      minutes: timeToMinutes(data[name]?.begins || ""),
+    }));
+
+    let next = prayers.find((p) => p.minutes > currentMinutes);
+    let nextData = data;
+    let isNextDay = false;
+
+    if (!next) {
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const tomorrowKey = dateKey(tomorrow);
+      const tomorrowData = prayerData[tomorrowKey];
+      if (tomorrowData) {
+        next = { name: "fajr", minutes: timeToMinutes(tomorrowData["fajr"]?.begins || "") };
+        nextData = tomorrowData;
+        isNextDay = true;
+      } else {
+        next = prayers[0];
+      }
+    }
+
+    resetCards();
+
+    if (!isNextDay) {
+      const nextCard = document.querySelector(`[data-prayer="${next.name}"]`);
+      if (nextCard) {
+        nextCard.classList.remove("bg-[#7A4A30]");
+        nextCard.classList.add("bg-[#C49A2A]", "scale-105");
+        const labelEl = nextCard.querySelector(".card-label");
+        if (labelEl) { labelEl.classList.remove("text-[#D4BC9A]"); labelEl.classList.add("text-[#5C3D2E]"); }
+        const timeEl = nextCard.querySelector(".prayer-time");
+        if (timeEl) { timeEl.classList.remove("text-white"); timeEl.classList.add("text-[#5C3D2E]"); }
+        const jamaatEl = nextCard.querySelector(".prayer-jamaat");
+        if (jamaatEl) { jamaatEl.classList.remove("text-[#C49A2A]"); jamaatEl.classList.add("text-[#5C3D2E]"); }
+      }
+    }
+
+    const nextEl = document.getElementById("next-prayer");
+    if (nextEl) {
+      const label = next.name.charAt(0).toUpperCase() + next.name.slice(1);
+      const time = nextData[next.name]?.begins || "";
+      nextEl.textContent = isNextDay ? `${label} (tomorrow) — ${time}` : `${label} — ${time}`;
+    }
+
+    startCountdown(next.minutes, isNextDay);
+  }
+
+  function startCountdown(targetMinutes: number, isNextDay: boolean = false) {
+    if (countdownInterval) clearInterval(countdownInterval);
+    countdownInterval = setInterval(() => {
+      const n = new Date();
+      const curMin = n.getHours() * 60 + n.getMinutes();
+      const curSec = n.getSeconds();
+      let diff = targetMinutes - curMin;
+      if (diff < 0 || isNextDay) diff += 24 * 60;
+      const diffSec = diff * 60 - curSec;
+      const h = Math.floor(diffSec / 3600);
+      const m = Math.floor((diffSec % 3600) / 60);
+      const s = diffSec % 60;
+      const el = document.getElementById("next-prayer-countdown");
+      if (el) el.textContent = `${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+    }, 1000);
+  }
+
+  async function init() {
+    try {
+      const res = await fetch("/data/prayer-times.json");
+      prayerData = await res.json();
+      renderDay(currentDate);
+    } catch (err) {
+      const dateEl = document.getElementById("prayer-date");
+      if (dateEl) dateEl.textContent = "Could not load prayer times";
+    }
+  }
+
+  document.getElementById("prev-day")?.addEventListener("click", () => {
+    currentDate = new Date(currentDate);
+    currentDate.setDate(currentDate.getDate() - 1);
+    renderDay(currentDate);
+  });
+
+  document.getElementById("next-day")?.addEventListener("click", () => {
+    currentDate = new Date(currentDate);
+    currentDate.setDate(currentDate.getDate() + 1);
+    renderDay(currentDate);
+  });
+
+  init();
+</script>

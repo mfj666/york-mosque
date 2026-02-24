@@ -1,0 +1,131 @@
+---
+const currentPath = Astro.url.pathname;
+---
+
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+
+    <a href="/">
+      <img src="/images/logo.png" alt="York Mosque" class="h-20 w-auto" />
+    </a>
+
+    <ul class="hidden md:flex items-center gap-1">
+      <li><a href="/" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Home</a></li>
+      <li><a href="/prayer-times" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Prayer Times</a></li>
+      <li><a href="/madrassah" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Madrassah</a></li>
+
+      <!-- Activities dropdown -->
+      <li class="relative group">
+        <a href="/activities" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E] flex items-center gap-1">
+          Activities
+          <svg class="w-3 h-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="absolute top-full left-0 mt-1 w-52 bg-white rounded-xl shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+          <div class="py-2">
+            <a href="/activities" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">All Activities</a>
+            <div class="border-t border-gray-100 my-1"></div>
+            <a href="/activities/study-circle" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Sunday Study Circle</a>
+            <a href="/activities/brothers-halaqah" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Brothers Halaqah</a>
+            <a href="/activities/sisters-halaqah" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Sisters Halaqah</a>
+            <a href="/scouts" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Scouts Group</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- Services dropdown -->
+      <li class="relative group">
+        <a href="#" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E] flex items-center gap-1">
+          Services
+          <svg class="w-3 h-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="absolute top-full left-0 mt-1 w-52 bg-white rounded-xl shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+          <div class="py-2">
+            <a href="/services/nikah" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Nikah</a>
+            <a href="/services/janazah" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Janazah</a>
+            <a href="/services/shahada" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Shahada</a>
+            <a href="/services/ask-the-imam" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Ask the Imam</a>
+            <a href="/services/facility-hire" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Facility Hire</a>
+          </div>
+        </div>
+      </li>
+
+      <li><a href="/visit" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Visit Us</a></li>
+      <li><a href="/outreach" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Outreach</a></li>
+
+      <!-- About dropdown -->
+      <li class="relative group">
+        <a href="/about" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E] flex items-center gap-1">
+          About
+          <svg class="w-3 h-3 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <div class="absolute top-full left-0 mt-1 w-52 bg-white rounded-xl shadow-lg border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+          <div class="py-2">
+            <a href="/about" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">About Us</a>
+            <div class="border-t border-gray-100 my-1"></div>
+            <a href="/about/our-story" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Our Story</a>
+            <a href="/about/team" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Our Team</a>
+            <a href="/about/york500" class="block px-4 py-2 text-sm text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">York500</a>
+          </div>
+        </div>
+      </li>
+
+      <li><a href="/contact" class="text-sm font-medium px-3 py-2 rounded-md transition-all duration-200 text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Contact</a></li>
+    </ul>
+
+    <a href="/donate" class="hidden md:inline-block bg-[#5C3D2E] text-white px-5 py-2 rounded-md text-sm font-semibold hover:bg-[#7A4A30] transition-colors duration-200">
+      Donate
+    </a>
+
+    <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu">
+      <span class="block w-6 h-0.5 bg-gray-700"></span>
+      <span class="block w-6 h-0.5 bg-gray-700"></span>
+      <span class="block w-6 h-0.5 bg-gray-700"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pb-4">
+    <ul class="flex flex-col gap-1 pt-3">
+      <li><a href="/" class="block text-sm font-medium px-3 py-2 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Home</a></li>
+      <li><a href="/prayer-times" class="block text-sm font-medium px-3 py-2 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Prayer Times</a></li>
+      <li><a href="/madrassah" class="block text-sm font-medium px-3 py-2 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Madrassah</a></li>
+      <li>
+        <p class="text-xs font-bold text-[#C49A2A] uppercase tracking-wider px-3 pt-3 pb-1">Activities</p>
+        <a href="/activities" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">All Activities</a>
+        <a href="/activities/study-circle" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Sunday Study Circle</a>
+        <a href="/activities/brothers-halaqah" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Brothers Halaqah</a>
+        <a href="/activities/sisters-halaqah" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Sisters Halaqah</a>
+        <a href="/scouts" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Scouts Group</a>
+      </li>
+      <li>
+        <p class="text-xs font-bold text-[#C49A2A] uppercase tracking-wider px-3 pt-3 pb-1">Services</p>
+        <a href="/services/nikah" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Nikah</a>
+        <a href="/services/janazah" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Janazah</a>
+        <a href="/services/shahada" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Shahada</a>
+        <a href="/services/ask-the-imam" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Ask the Imam</a>
+        <a href="/services/facility-hire" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Facility Hire</a>
+      </li>
+      <li><a href="/visit" class="block text-sm font-medium px-3 py-2 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Visit Us</a></li>
+      <li><a href="/outreach" class="block text-sm font-medium px-3 py-2 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Outreach</a></li>
+      <li>
+        <p class="text-xs font-bold text-[#C49A2A] uppercase tracking-wider px-3 pt-3 pb-1">About</p>
+        <a href="/about" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">About Us</a>
+        <a href="/about/our-story" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Our Story</a>
+        <a href="/about/team" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Our Team</a>
+        <a href="/about/york500" class="block text-sm px-5 py-1.5 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">York500</a>
+      </li>
+      <li><a href="/contact" class="block text-sm font-medium px-3 py-2 rounded-md text-gray-600 hover:bg-[#F5F0E8] hover:text-[#5C3D2E]">Contact</a></li>
+      <li class="mt-2">
+        <a href="/donate" class="block text-center bg-[#5C3D2E] text-white px-5 py-2 rounded-md text-sm font-semibold hover:bg-[#7A4A30] transition-colors duration-200">Donate</a>
+      </li>
+    </ul>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById("mobile-menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  btn?.addEventListener("click", () => {
+    menu?.classList.toggle("hidden");
+  });
+</script>

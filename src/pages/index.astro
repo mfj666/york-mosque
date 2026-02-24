@@ -1,17 +1,216 @@
 ---
-
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PrayerTimes from "../components/PrayerTimes.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="Home"
+  description="York Mosque & Islamic Centre — Serving York's Muslim community since 1982."
+>
+
+  <PrayerTimes />
+
+  <section class="relative bg-[#5C3D2E] text-white overflow-hidden">
+	<div class="absolute inset-0 hero-pattern"></div>
+	<div class="relative max-w-7xl mx-auto px-4 py-20 md:py-28 flex flex-col md:flex-row items-center gap-10">
+	  <div class="flex-1 text-center md:text-left">
+		<p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-3">
+		  Est. 1982 · York, England
+		</p>
+		<h1 class="playfair text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+		  Welcome to York Mosque and Islamic Centre
+		</h1>
+		<p class="text-[#D4BC9A] text-lg md:text-xl leading-relaxed max-w-xl mb-8">
+		  A place of worship, learning and community in the heart of York — open to everyone since 1982.
+		</p>
+		<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+		  <a href="/visit" class="btn-gold text-center">Plan Your Visit</a>
+		  <a href="/about" class="border border-white text-white px-7 py-3 rounded-md font-semibold hover:bg-white hover:text-[#5C3D2E] transition-colors duration-200 text-center">Our Story</a>
+		</div>
+	  </div>
+	  <div class="flex-1 flex justify-center">
+		<div class="w-full max-w-lg h-72 md:h-96 rounded-2xl overflow-hidden shadow-2xl">
+		  <img src="/images/mosque-building.jpg" alt="York Mosque building" class="w-full h-full object-cover" />
+		</div>
+	  </div>
+	</div>
+  </section>
+
+  <section class="bg-white border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-4 grid grid-cols-2 md:grid-cols-4 gap-3">
+      <a href="/prayer-times" class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F0E8] border border-gray-100 hover:border-[#C49A2A] transition-all duration-200 group">
+        <span class="text-2xl">🕌</span>
+        <span class="text-sm font-semibold text-gray-700 group-hover:text-[#5C3D2E]">Prayer Times</span>
+      </a>
+      <a href="/madrassah" class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F0E8] border border-gray-100 hover:border-[#C49A2A] transition-all duration-200 group">
+        <span class="text-2xl">📚</span>
+        <span class="text-sm font-semibold text-gray-700 group-hover:text-[#5C3D2E]">Madrassah</span>
+      </a>
+      <a href="/visit" class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F0E8] border border-gray-100 hover:border-[#C49A2A] transition-all duration-200 group">
+        <span class="text-2xl">📍</span>
+        <span class="text-sm font-semibold text-gray-700 group-hover:text-[#5C3D2E]">Visit Us</span>
+      </a>
+      <a href="/contact" class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#F5F0E8] border border-gray-100 hover:border-[#C49A2A] transition-all duration-200 group">
+        <span class="text-2xl">✉️</span>
+        <span class="text-sm font-semibold text-gray-700 group-hover:text-[#5C3D2E]">Contact</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-[#F5F0E8]">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+      <div class="flex-1">
+        <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Who We Are</p>
+        <h2 class="section-title">Rooted in York. Open to All.</h2>
+        <div class="gold-divider"></div>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          York Mosque and Islamic Centre has been serving York's Muslim community since 1982. We are a place of worship, education and community engagement — proudly woven into the fabric of this historic city.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          From interfaith events at York Minster to being awarded Team of the Year for our work during the 2016 York floods — we believe in being active, compassionate neighbours to everyone in our city.
+        </p>
+        <a href="/about" class="btn-primary">Learn Our Story</a>
+      </div>
+      <div class="flex-1 grid grid-cols-2 gap-4">
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <p class="playfair text-3xl font-bold text-[#5C3D2E]">1982</p>
+          <p class="text-gray-500 text-sm mt-1">Est. in York</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <p class="playfair text-3xl font-bold text-[#5C3D2E]">40+</p>
+          <p class="text-gray-500 text-sm mt-1">Years Serving York</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <p class="playfair text-3xl font-bold text-[#5C3D2E]">5</p>
+          <p class="text-gray-500 text-sm mt-1">Weekly Activities</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+          <p class="playfair text-3xl font-bold text-[#5C3D2E]">500+</p>
+          <p class="text-gray-500 text-sm mt-1">New Mosque Donors</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="w-full h-48 md:h-72 overflow-hidden">
+    <img src="/images/eid-prayer.jpg" alt="Eid prayer at York Mosque" class="w-full h-full object-cover object-center" />
+  </div>
+
+  <section class="py-16 px-4 bg-[#D4BC9A]">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10">
+      <div class="flex-1">
+        <p class="text-[#5C3D2E] text-sm font-semibold uppercase tracking-widest mb-2">Building Campaign</p>
+        <h2 class="playfair text-3xl md:text-4xl font-bold text-[#5C3D2E] mb-4">York500 — Help Build Our New Mosque</h2>
+        <div class="h-0.5 w-12 bg-[#5C3D2E] mb-6"></div>
+        <p class="text-[#5C3D2E] leading-relaxed mb-4 opacity-80">
+          We are building a new mosque for York — a permanent home for our growing community. The York500 initiative aims to bring together 500+ regular donors, each giving what they can, to make this dream a reality.
+        </p>
+        <p class="text-[#5C3D2E] leading-relaxed mb-8 opacity-80">
+          Even a small monthly contribution makes a lasting difference. This is your chance to have a share in building the House of Allah in York.
+        </p>
+        <a href="/donate" class="btn-primary">Support York500</a>
+      </div>
+      <div class="flex-1 rounded-2xl overflow-hidden h-80 shadow-sm">
+        <img src="/images/eid-celeb-outside.jpg" alt="York Mosque community celebration" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Get Involved</p>
+        <h2 class="section-title">Weekly Activities</h2>
+        <div class="gold-divider centered"></div>
+        <p class="section-subtitle max-w-xl mx-auto">There is something for everyone at York Mosque — come and be part of our community.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-[#F5F0E8] rounded-xl p-6 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200">
+          <span class="text-3xl mb-4 block">📖</span>
+          <h3 class="playfair text-lg font-semibold text-[#5C3D2E] mb-1">Sunday Study Circle</h3>
+          <p class="text-[#C49A2A] text-xs font-semibold uppercase tracking-wide mb-3">Every Sunday · 2:30 PM</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Basics of Islam, Aqeedah and Fiqh with Q&A. Available via Zoom — contact us for the link.</p>
+        </div>
+        <div class="bg-[#F5F0E8] rounded-xl p-6 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200">
+          <span class="text-3xl mb-4 block">🤲</span>
+          <h3 class="playfair text-lg font-semibold text-[#5C3D2E] mb-1">Brothers Quran Halaqah</h3>
+          <p class="text-[#C49A2A] text-xs font-semibold uppercase tracking-wide mb-3">Every Friday · After Isha</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Weekly Quran circle for brothers, held in the mosque after Isha salah.</p>
+        </div>
+        <div class="bg-[#F5F0E8] rounded-xl p-6 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200">
+          <span class="text-3xl mb-4 block">🌸</span>
+          <h3 class="playfair text-lg font-semibold text-[#5C3D2E] mb-1">Sisters Quran Halaqah</h3>
+          <p class="text-[#C49A2A] text-xs font-semibold uppercase tracking-wide mb-3">Every Sunday · 3:00 PM</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Online Quran circle exclusively for sisters. Contact us for the Zoom link.</p>
+        </div>
+        <div class="bg-[#F5F0E8] rounded-xl p-6 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200">
+          <span class="text-3xl mb-4 block">⚜️</span>
+          <h3 class="playfair text-lg font-semibold text-[#5C3D2E] mb-1">Scouts Group</h3>
+          <p class="text-[#C49A2A] text-xs font-semibold uppercase tracking-wide mb-3">Every Saturday · 2:00-4:00 PM</p>
+          <p class="text-gray-600 text-sm leading-relaxed">York Mosque Scouts — part of the UK Scout Association and Muslim Scout Fellowship.</p>
+        </div>
+        <div class="bg-[#F5F0E8] rounded-xl p-6 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200">
+          <span class="text-3xl mb-4 block">🏫</span>
+          <h3 class="playfair text-lg font-semibold text-[#5C3D2E] mb-1">Madrassah</h3>
+          <p class="text-[#C49A2A] text-xs font-semibold uppercase tracking-wide mb-3">Mon, Tue and Saturday</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Islamic education for children. Saturday 10AM-2PM, Monday and Tuesday 5:30-7:30PM.</p>
+        </div>
+        <div class="bg-[#F5F0E8] rounded-xl p-6 border border-gray-100 hover:border-[#C49A2A] hover:shadow-md transition-all duration-200">
+          <span class="text-3xl mb-4 block">🌍</span>
+          <h3 class="playfair text-lg font-semibold text-[#5C3D2E] mb-1">Community Outreach</h3>
+          <p class="text-[#C49A2A] text-xs font-semibold uppercase tracking-wide mb-3">Throughout the year</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Interfaith events, open days, and community initiatives across York.</p>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="/activities" class="btn-primary">View All Activities</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-[#F5F0E8]">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-2">Our Community</p>
+        <h2 class="section-title">Part of York's Story</h2>
+        <div class="gold-divider centered"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100 text-center">
+          <span class="text-4xl mb-4 block">🏆</span>
+          <h3 class="playfair text-xl font-semibold text-[#5C3D2E] mb-3">Team of the Year 2016</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">York Mosque was awarded Team of the Year for our response during the devastating York floods — helping neighbours regardless of faith.</p>
+        </div>
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100 text-center">
+          <span class="text-4xl mb-4 block">🤝</span>
+          <h3 class="playfair text-xl font-semibold text-[#5C3D2E] mb-3">Interfaith Leadership</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">From visits to York Minster to hosting the Archbishop of York and HRH the Duke of Kent — we are proud to build bridges across our city.</p>
+        </div>
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100 text-center">
+          <span class="text-4xl mb-4 block">🕌</span>
+          <h3 class="playfair text-xl font-semibold text-[#5C3D2E] mb-3">Open to Everyone</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">We welcome visitors, school groups and anyone curious about Islam. Our open days and guided visits are always free.</p>
+        </div>
+      </div>
+      <div class="text-center mt-10">
+        <a href="/outreach" class="btn-primary">Our Community Work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-[#5C3D2E] text-white text-center">
+    <div class="max-w-2xl mx-auto">
+      <p class="text-[#C49A2A] text-sm font-semibold uppercase tracking-widest mb-3">You Are Welcome Here</p>
+      <h2 class="playfair text-3xl md:text-4xl font-bold mb-4">Come and Visit Us</h2>
+      <div class="h-0.5 w-12 bg-[#C49A2A] mx-auto mb-6"></div>
+      <p class="text-[#D4BC9A] leading-relaxed mb-8">
+        Whether you are Muslim or not, you are always welcome at York Mosque. Come for prayer, a guided tour, or simply to learn more about our community.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/visit" class="btn-gold">Plan Your Visit</a>
+        <a href="/contact" class="border border-white text-white px-7 py-3 rounded-md font-semibold hover:bg-white hover:text-[#5C3D2E] transition-colors duration-200">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

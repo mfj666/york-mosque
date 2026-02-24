@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --color-brown: #5C3D2E;
+  --color-brown-light: #7A4A30;
+  --color-yellow: #C49A2A;
+  --color-yellow-dark: #B8860B;
+  --color-tan: #D4BC9A;
+  --color-stone: #F5F0E8;
+  --color-deep: #2C4A5A;
+  --color-white: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #6b7280;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F5F0E8;
+  color: #1a1a1a;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+.btn-primary {
+  background-color: #5C3D2E;
+  color: white;
+  padding: 0.75rem 1.75rem;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.2s ease;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background-color: #7A4A30;
+}
+
+.btn-gold {
+  background-color: #C49A2A;
+  color: #5C3D2E;
+  padding: 0.75rem 1.75rem;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.2s ease;
+  display: inline-block;
+}
+
+.btn-gold:hover {
+  background-color: #B8860B;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #5C3D2E;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: #6b7280;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+}
+
+.gold-divider {
+  width: 60px;
+  height: 3px;
+  background-color: #C49A2A;
+  margin: 0.75rem 0 1.5rem 0;
+}
+
+.gold-divider.centered {
+  margin: 0.75rem auto 1.5rem auto;
+}
+
+.playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero-pattern {
+  background-color: transparent;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}

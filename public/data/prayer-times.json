@@ -1,0 +1,9127 @@
+{
+  "2026-01-01": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:17 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:06 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:58 PM",
+      "jamaat": "3:58 PM"
+    },
+    "isha": {
+      "begins": "5:18 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-02": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:18 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:07 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:59 PM",
+      "jamaat": "3:59 PM"
+    },
+    "isha": {
+      "begins": "5:19 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-03": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:18 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:08 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:00 PM",
+      "jamaat": "4:00 PM"
+    },
+    "isha": {
+      "begins": "5:20 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-04": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:19 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:09 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:01 PM",
+      "jamaat": "4:01 PM"
+    },
+    "isha": {
+      "begins": "5:21 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-05": {
+    "fajr": {
+      "begins": "6:41 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:21 AM"
+    },
+    "dhuhr": {
+      "begins": "12:19 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:10 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:02 PM",
+      "jamaat": "4:02 PM"
+    },
+    "isha": {
+      "begins": "5:22 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-06": {
+    "fajr": {
+      "begins": "6:41 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:21 AM"
+    },
+    "dhuhr": {
+      "begins": "12:20 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:12 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:04 PM",
+      "jamaat": "4:04 PM"
+    },
+    "isha": {
+      "begins": "5:24 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-07": {
+    "fajr": {
+      "begins": "6:40 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:20 AM"
+    },
+    "dhuhr": {
+      "begins": "12:20 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:13 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:05 PM",
+      "jamaat": "4:05 PM"
+    },
+    "isha": {
+      "begins": "5:25 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-08": {
+    "fajr": {
+      "begins": "6:40 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:20 AM"
+    },
+    "dhuhr": {
+      "begins": "12:21 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:14 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:07 PM",
+      "jamaat": "4:07 PM"
+    },
+    "isha": {
+      "begins": "5:27 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-09": {
+    "fajr": {
+      "begins": "6:39 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:19 AM"
+    },
+    "dhuhr": {
+      "begins": "12:21 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:16 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:08 PM",
+      "jamaat": "4:08 PM"
+    },
+    "isha": {
+      "begins": "5:28 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-10": {
+    "fajr": {
+      "begins": "6:38 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:18 AM"
+    },
+    "dhuhr": {
+      "begins": "12:21 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:17 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:10 PM",
+      "jamaat": "4:10 PM"
+    },
+    "isha": {
+      "begins": "5:30 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-11": {
+    "fajr": {
+      "begins": "6:38 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:18 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:18 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:11 PM",
+      "jamaat": "4:11 PM"
+    },
+    "isha": {
+      "begins": "5:31 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-12": {
+    "fajr": {
+      "begins": "6:37 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:17 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:20 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:13 PM",
+      "jamaat": "4:13 PM"
+    },
+    "isha": {
+      "begins": "5:33 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-13": {
+    "fajr": {
+      "begins": "6:36 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:16 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:21 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:14 PM",
+      "jamaat": "4:14 PM"
+    },
+    "isha": {
+      "begins": "5:34 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-14": {
+    "fajr": {
+      "begins": "6:35 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:15 AM"
+    },
+    "dhuhr": {
+      "begins": "12:23 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:23 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:16 PM",
+      "jamaat": "4:16 PM"
+    },
+    "isha": {
+      "begins": "5:36 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-15": {
+    "fajr": {
+      "begins": "6:34 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:14 AM"
+    },
+    "dhuhr": {
+      "begins": "12:23 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:25 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:18 PM",
+      "jamaat": "4:18 PM"
+    },
+    "isha": {
+      "begins": "5:38 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-16": {
+    "fajr": {
+      "begins": "6:33 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:13 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:26 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:19 PM",
+      "jamaat": "4:19 PM"
+    },
+    "isha": {
+      "begins": "5:39 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-17": {
+    "fajr": {
+      "begins": "6:32 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:12 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:28 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:21 PM",
+      "jamaat": "4:21 PM"
+    },
+    "isha": {
+      "begins": "5:41 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-18": {
+    "fajr": {
+      "begins": "6:31 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:11 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:29 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:23 PM",
+      "jamaat": "4:23 PM"
+    },
+    "isha": {
+      "begins": "5:43 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-19": {
+    "fajr": {
+      "begins": "6:30 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:10 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:31 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:25 PM",
+      "jamaat": "4:25 PM"
+    },
+    "isha": {
+      "begins": "5:45 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-20": {
+    "fajr": {
+      "begins": "6:29 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:09 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:33 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:27 PM",
+      "jamaat": "4:27 PM"
+    },
+    "isha": {
+      "begins": "5:47 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-21": {
+    "fajr": {
+      "begins": "6:27 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:07 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:34 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:28 PM",
+      "jamaat": "4:28 PM"
+    },
+    "isha": {
+      "begins": "5:48 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-22": {
+    "fajr": {
+      "begins": "6:26 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:06 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:36 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:30 PM",
+      "jamaat": "4:30 PM"
+    },
+    "isha": {
+      "begins": "5:50 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-23": {
+    "fajr": {
+      "begins": "6:25 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:05 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:38 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:32 PM",
+      "jamaat": "4:32 PM"
+    },
+    "isha": {
+      "begins": "5:52 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-24": {
+    "fajr": {
+      "begins": "6:23 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:03 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:40 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:34 PM",
+      "jamaat": "4:34 PM"
+    },
+    "isha": {
+      "begins": "5:54 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-25": {
+    "fajr": {
+      "begins": "6:22 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:02 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:42 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:36 PM",
+      "jamaat": "4:36 PM"
+    },
+    "isha": {
+      "begins": "5:56 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-26": {
+    "fajr": {
+      "begins": "6:20 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:00 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:43 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:38 PM",
+      "jamaat": "4:38 PM"
+    },
+    "isha": {
+      "begins": "5:58 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-27": {
+    "fajr": {
+      "begins": "6:19 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:59 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:45 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:40 PM",
+      "jamaat": "4:40 PM"
+    },
+    "isha": {
+      "begins": "6:00 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-28": {
+    "fajr": {
+      "begins": "6:17 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:57 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:47 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:42 PM",
+      "jamaat": "4:42 PM"
+    },
+    "isha": {
+      "begins": "6:02 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-29": {
+    "fajr": {
+      "begins": "6:16 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:56 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:49 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:44 PM",
+      "jamaat": "4:44 PM"
+    },
+    "isha": {
+      "begins": "6:04 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-30": {
+    "fajr": {
+      "begins": "6:14 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:54 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:51 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:46 PM",
+      "jamaat": "4:46 PM"
+    },
+    "isha": {
+      "begins": "6:06 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-01-31": {
+    "fajr": {
+      "begins": "6:12 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:52 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:52 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:48 PM",
+      "jamaat": "4:48 PM"
+    },
+    "isha": {
+      "begins": "6:08 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-01": {
+    "fajr": {
+      "begins": "6:11 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:51 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:54 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:50 PM",
+      "jamaat": "4:50 PM"
+    },
+    "isha": {
+      "begins": "6:10 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-02": {
+    "fajr": {
+      "begins": "6:09 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:49 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:56 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:52 PM",
+      "jamaat": "4:52 PM"
+    },
+    "isha": {
+      "begins": "6:12 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-03": {
+    "fajr": {
+      "begins": "6:07 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:47 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:58 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:54 PM",
+      "jamaat": "4:54 PM"
+    },
+    "isha": {
+      "begins": "6:14 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-04": {
+    "fajr": {
+      "begins": "6:05 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:45 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:00 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:56 PM",
+      "jamaat": "4:56 PM"
+    },
+    "isha": {
+      "begins": "6:16 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-05": {
+    "fajr": {
+      "begins": "6:03 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:43 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:02 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:58 PM",
+      "jamaat": "4:58 PM"
+    },
+    "isha": {
+      "begins": "6:18 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-06": {
+    "fajr": {
+      "begins": "6:02 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:42 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "3:04 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:00 PM",
+      "jamaat": "5:00 PM"
+    },
+    "isha": {
+      "begins": "6:20 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-07": {
+    "fajr": {
+      "begins": "6:00 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:40 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:05 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:02 PM",
+      "jamaat": "5:02 PM"
+    },
+    "isha": {
+      "begins": "6:22 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-08": {
+    "fajr": {
+      "begins": "5:58 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:38 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:07 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:04 PM",
+      "jamaat": "5:04 PM"
+    },
+    "isha": {
+      "begins": "6:24 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-09": {
+    "fajr": {
+      "begins": "5:56 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:36 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:09 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:06 PM",
+      "jamaat": "5:06 PM"
+    },
+    "isha": {
+      "begins": "6:26 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-10": {
+    "fajr": {
+      "begins": "5:54 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:34 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:11 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:08 PM",
+      "jamaat": "5:08 PM"
+    },
+    "isha": {
+      "begins": "6:28 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-11": {
+    "fajr": {
+      "begins": "5:52 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:32 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:13 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:10 PM",
+      "jamaat": "5:10 PM"
+    },
+    "isha": {
+      "begins": "6:30 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-12": {
+    "fajr": {
+      "begins": "5:50 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:30 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:15 PM",
+      "jamaat": "3:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:12 PM",
+      "jamaat": "5:12 PM"
+    },
+    "isha": {
+      "begins": "6:32 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-13": {
+    "fajr": {
+      "begins": "5:48 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:28 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "3:17 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:14 PM",
+      "jamaat": "5:14 PM"
+    },
+    "isha": {
+      "begins": "6:34 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-14": {
+    "fajr": {
+      "begins": "5:46 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:26 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:19 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:16 PM",
+      "jamaat": "5:16 PM"
+    },
+    "isha": {
+      "begins": "6:36 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-15": {
+    "fajr": {
+      "begins": "5:44 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:24 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:20 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:18 PM",
+      "jamaat": "5:18 PM"
+    },
+    "isha": {
+      "begins": "6:38 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-16": {
+    "fajr": {
+      "begins": "5:42 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:22 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:20 PM",
+      "jamaat": "5:20 PM"
+    },
+    "isha": {
+      "begins": "6:40 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-17": {
+    "fajr": {
+      "begins": "5:39 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:19 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:24 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:22 PM",
+      "jamaat": "5:22 PM"
+    },
+    "isha": {
+      "begins": "6:42 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-18": {
+    "fajr": {
+      "begins": "5:37 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:17 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:26 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:24 PM",
+      "jamaat": "5:24 PM"
+    },
+    "isha": {
+      "begins": "6:44 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-19": {
+    "fajr": {
+      "begins": "5:35 AM",
+      "jamaat": "5:55 AM"
+    },
+    "sunrise": {
+      "begins": "7:15 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:28 PM",
+      "jamaat": "3:45 PM"
+    },
+    "maghrib": {
+      "begins": "5:26 PM",
+      "jamaat": "5:26 PM"
+    },
+    "isha": {
+      "begins": "6:46 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-20": {
+    "fajr": {
+      "begins": "5:33 AM",
+      "jamaat": "5:53 AM"
+    },
+    "sunrise": {
+      "begins": "7:13 AM"
+    },
+    "dhuhr": {
+      "begins": "12:28 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "3:30 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:28 PM",
+      "jamaat": "5:28 PM"
+    },
+    "isha": {
+      "begins": "6:48 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-21": {
+    "fajr": {
+      "begins": "5:31 AM",
+      "jamaat": "5:51 AM"
+    },
+    "sunrise": {
+      "begins": "7:11 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:31 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:30 PM",
+      "jamaat": "5:30 PM"
+    },
+    "isha": {
+      "begins": "6:50 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-22": {
+    "fajr": {
+      "begins": "5:28 AM",
+      "jamaat": "5:48 AM"
+    },
+    "sunrise": {
+      "begins": "7:08 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:33 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:32 PM",
+      "jamaat": "5:32 PM"
+    },
+    "isha": {
+      "begins": "6:52 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-23": {
+    "fajr": {
+      "begins": "5:26 AM",
+      "jamaat": "5:46 AM"
+    },
+    "sunrise": {
+      "begins": "7:06 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:35 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:34 PM",
+      "jamaat": "5:34 PM"
+    },
+    "isha": {
+      "begins": "6:54 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-24": {
+    "fajr": {
+      "begins": "5:24 AM",
+      "jamaat": "5:44 AM"
+    },
+    "sunrise": {
+      "begins": "7:04 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:37 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:36 PM",
+      "jamaat": "5:36 PM"
+    },
+    "isha": {
+      "begins": "6:56 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-25": {
+    "fajr": {
+      "begins": "5:22 AM",
+      "jamaat": "5:42 AM"
+    },
+    "sunrise": {
+      "begins": "7:02 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:38 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:38 PM",
+      "jamaat": "5:38 PM"
+    },
+    "isha": {
+      "begins": "6:58 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-26": {
+    "fajr": {
+      "begins": "5:19 AM",
+      "jamaat": "5:39 AM"
+    },
+    "sunrise": {
+      "begins": "6:59 AM"
+    },
+    "dhuhr": {
+      "begins": "12:27 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:40 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:40 PM",
+      "jamaat": "5:40 PM"
+    },
+    "isha": {
+      "begins": "7:00 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-27": {
+    "fajr": {
+      "begins": "5:17 AM",
+      "jamaat": "5:37 AM"
+    },
+    "sunrise": {
+      "begins": "6:57 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "3:42 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:42 PM",
+      "jamaat": "5:42 PM"
+    },
+    "isha": {
+      "begins": "7:02 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-02-28": {
+    "fajr": {
+      "begins": "5:15 AM",
+      "jamaat": "5:35 AM"
+    },
+    "sunrise": {
+      "begins": "6:55 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:44 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:44 PM",
+      "jamaat": "5:44 PM"
+    },
+    "isha": {
+      "begins": "7:04 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-01": {
+    "fajr": {
+      "begins": "5:12 AM",
+      "jamaat": "5:32 AM"
+    },
+    "sunrise": {
+      "begins": "6:52 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:45 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:46 PM",
+      "jamaat": "5:46 PM"
+    },
+    "isha": {
+      "begins": "7:06 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-02": {
+    "fajr": {
+      "begins": "5:10 AM",
+      "jamaat": "5:30 AM"
+    },
+    "sunrise": {
+      "begins": "6:50 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:47 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:48 PM",
+      "jamaat": "5:48 PM"
+    },
+    "isha": {
+      "begins": "7:08 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-03": {
+    "fajr": {
+      "begins": "5:08 AM",
+      "jamaat": "5:28 AM"
+    },
+    "sunrise": {
+      "begins": "6:48 AM"
+    },
+    "dhuhr": {
+      "begins": "12:26 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:49 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:50 PM",
+      "jamaat": "5:50 PM"
+    },
+    "isha": {
+      "begins": "7:10 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-04": {
+    "fajr": {
+      "begins": "5:05 AM",
+      "jamaat": "5:25 AM"
+    },
+    "sunrise": {
+      "begins": "6:45 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:51 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:52 PM",
+      "jamaat": "5:52 PM"
+    },
+    "isha": {
+      "begins": "7:12 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-05": {
+    "fajr": {
+      "begins": "5:03 AM",
+      "jamaat": "5:23 AM"
+    },
+    "sunrise": {
+      "begins": "6:43 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:52 PM",
+      "jamaat": "4:00 PM"
+    },
+    "maghrib": {
+      "begins": "5:54 PM",
+      "jamaat": "5:54 PM"
+    },
+    "isha": {
+      "begins": "7:14 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-06": {
+    "fajr": {
+      "begins": "5:01 AM",
+      "jamaat": "5:21 AM"
+    },
+    "sunrise": {
+      "begins": "6:41 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "3:54 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:56 PM",
+      "jamaat": "5:56 PM"
+    },
+    "isha": {
+      "begins": "7:16 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-07": {
+    "fajr": {
+      "begins": "4:58 AM",
+      "jamaat": "5:18 AM"
+    },
+    "sunrise": {
+      "begins": "6:38 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:56 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:57 PM",
+      "jamaat": "5:57 PM"
+    },
+    "isha": {
+      "begins": "7:17 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-08": {
+    "fajr": {
+      "begins": "4:56 AM",
+      "jamaat": "5:16 AM"
+    },
+    "sunrise": {
+      "begins": "6:36 AM"
+    },
+    "dhuhr": {
+      "begins": "12:25 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:57 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:59 PM",
+      "jamaat": "5:59 PM"
+    },
+    "isha": {
+      "begins": "7:19 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-09": {
+    "fajr": {
+      "begins": "4:53 AM",
+      "jamaat": "5:13 AM"
+    },
+    "sunrise": {
+      "begins": "6:33 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "3:59 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:01 PM",
+      "jamaat": "6:01 PM"
+    },
+    "isha": {
+      "begins": "7:21 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-10": {
+    "fajr": {
+      "begins": "4:51 AM",
+      "jamaat": "5:11 AM"
+    },
+    "sunrise": {
+      "begins": "6:31 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:00 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:03 PM",
+      "jamaat": "6:03 PM"
+    },
+    "isha": {
+      "begins": "7:23 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-11": {
+    "fajr": {
+      "begins": "4:48 AM",
+      "jamaat": "5:08 AM"
+    },
+    "sunrise": {
+      "begins": "6:28 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:02 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:05 PM",
+      "jamaat": "6:05 PM"
+    },
+    "isha": {
+      "begins": "7:25 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-12": {
+    "fajr": {
+      "begins": "4:46 AM",
+      "jamaat": "5:06 AM"
+    },
+    "sunrise": {
+      "begins": "6:26 AM"
+    },
+    "dhuhr": {
+      "begins": "12:24 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:04 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:07 PM",
+      "jamaat": "6:07 PM"
+    },
+    "isha": {
+      "begins": "7:27 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-13": {
+    "fajr": {
+      "begins": "4:44 AM",
+      "jamaat": "5:04 AM"
+    },
+    "sunrise": {
+      "begins": "6:24 AM"
+    },
+    "dhuhr": {
+      "begins": "12:23 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "4:05 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:09 PM",
+      "jamaat": "6:09 PM"
+    },
+    "isha": {
+      "begins": "7:29 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-14": {
+    "fajr": {
+      "begins": "4:41 AM",
+      "jamaat": "5:01 AM"
+    },
+    "sunrise": {
+      "begins": "6:21 AM"
+    },
+    "dhuhr": {
+      "begins": "12:23 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:07 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:11 PM",
+      "jamaat": "6:11 PM"
+    },
+    "isha": {
+      "begins": "7:31 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-15": {
+    "fajr": {
+      "begins": "4:39 AM",
+      "jamaat": "4:59 AM"
+    },
+    "sunrise": {
+      "begins": "6:19 AM"
+    },
+    "dhuhr": {
+      "begins": "12:23 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:08 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:13 PM",
+      "jamaat": "6:13 PM"
+    },
+    "isha": {
+      "begins": "7:33 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-16": {
+    "fajr": {
+      "begins": "4:36 AM",
+      "jamaat": "4:56 AM"
+    },
+    "sunrise": {
+      "begins": "6:16 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:10 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:15 PM",
+      "jamaat": "6:15 PM"
+    },
+    "isha": {
+      "begins": "7:35 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-17": {
+    "fajr": {
+      "begins": "4:34 AM",
+      "jamaat": "4:54 AM"
+    },
+    "sunrise": {
+      "begins": "6:14 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:11 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:16 PM",
+      "jamaat": "6:16 PM"
+    },
+    "isha": {
+      "begins": "7:36 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-18": {
+    "fajr": {
+      "begins": "4:31 AM",
+      "jamaat": "4:51 AM"
+    },
+    "sunrise": {
+      "begins": "6:11 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:13 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:18 PM",
+      "jamaat": "6:18 PM"
+    },
+    "isha": {
+      "begins": "7:38 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-19": {
+    "fajr": {
+      "begins": "4:29 AM",
+      "jamaat": "4:49 AM"
+    },
+    "sunrise": {
+      "begins": "6:09 AM"
+    },
+    "dhuhr": {
+      "begins": "12:22 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:15 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:20 PM",
+      "jamaat": "6:20 PM"
+    },
+    "isha": {
+      "begins": "7:40 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-20": {
+    "fajr": {
+      "begins": "4:26 AM",
+      "jamaat": "4:46 AM"
+    },
+    "sunrise": {
+      "begins": "6:06 AM"
+    },
+    "dhuhr": {
+      "begins": "12:21 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "4:16 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:22 PM",
+      "jamaat": "6:22 PM"
+    },
+    "isha": {
+      "begins": "7:42 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-21": {
+    "fajr": {
+      "begins": "4:24 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:04 AM"
+    },
+    "dhuhr": {
+      "begins": "12:21 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:18 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:24 PM",
+      "jamaat": "6:24 PM"
+    },
+    "isha": {
+      "begins": "7:44 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-22": {
+    "fajr": {
+      "begins": "4:22 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:02 AM"
+    },
+    "dhuhr": {
+      "begins": "12:21 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:19 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:26 PM",
+      "jamaat": "6:26 PM"
+    },
+    "isha": {
+      "begins": "7:46 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-23": {
+    "fajr": {
+      "begins": "4:19 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:59 AM"
+    },
+    "dhuhr": {
+      "begins": "12:20 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:21 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:28 PM",
+      "jamaat": "6:28 PM"
+    },
+    "isha": {
+      "begins": "7:48 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-24": {
+    "fajr": {
+      "begins": "4:17 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:57 AM"
+    },
+    "dhuhr": {
+      "begins": "12:20 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:22 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:30 PM",
+      "jamaat": "6:30 PM"
+    },
+    "isha": {
+      "begins": "7:50 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-25": {
+    "fajr": {
+      "begins": "4:14 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:54 AM"
+    },
+    "dhuhr": {
+      "begins": "12:20 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:23 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:32 PM",
+      "jamaat": "6:32 PM"
+    },
+    "isha": {
+      "begins": "7:52 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-26": {
+    "fajr": {
+      "begins": "4:12 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:52 AM"
+    },
+    "dhuhr": {
+      "begins": "12:19 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:25 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:33 PM",
+      "jamaat": "6:33 PM"
+    },
+    "isha": {
+      "begins": "7:53 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-03-27": {
+    "fajr": {
+      "begins": "4:09 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:49 AM"
+    },
+    "dhuhr": {
+      "begins": "12:19 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "4:26 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:35 PM",
+      "jamaat": "6:35 PM"
+    },
+    "isha": {
+      "begins": "7:55 PM",
+      "jamaat": "8:05 PM"
+    }
+  },
+  "2026-03-28": {
+    "fajr": {
+      "begins": "4:07 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:47 AM"
+    },
+    "dhuhr": {
+      "begins": "12:19 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "4:28 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:37 PM",
+      "jamaat": "6:37 PM"
+    },
+    "isha": {
+      "begins": "7:57 PM",
+      "jamaat": "8:07 PM"
+    }
+  },
+  "2026-03-29": {
+    "fajr": {
+      "begins": "5:04 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:44 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:29 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:39 PM",
+      "jamaat": "7:39 PM"
+    },
+    "isha": {
+      "begins": "8:59 PM",
+      "jamaat": "9:09 PM"
+    }
+  },
+  "2026-03-30": {
+    "fajr": {
+      "begins": "5:02 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:42 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:31 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:41 PM",
+      "jamaat": "7:41 PM"
+    },
+    "isha": {
+      "begins": "9:01 PM",
+      "jamaat": "9:11 PM"
+    }
+  },
+  "2026-03-31": {
+    "fajr": {
+      "begins": "4:59 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:39 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:32 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:43 PM",
+      "jamaat": "7:43 PM"
+    },
+    "isha": {
+      "begins": "9:03 PM",
+      "jamaat": "9:13 PM"
+    }
+  },
+  "2026-04-01": {
+    "fajr": {
+      "begins": "4:57 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:37 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:33 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:45 PM",
+      "jamaat": "7:45 PM"
+    },
+    "isha": {
+      "begins": "9:05 PM",
+      "jamaat": "9:15 PM"
+    }
+  },
+  "2026-04-02": {
+    "fajr": {
+      "begins": "4:54 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:34 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:35 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:46 PM",
+      "jamaat": "7:46 PM"
+    },
+    "isha": {
+      "begins": "9:06 PM",
+      "jamaat": "9:16 PM"
+    }
+  },
+  "2026-04-03": {
+    "fajr": {
+      "begins": "4:52 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:36 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:48 PM",
+      "jamaat": "7:48 PM"
+    },
+    "isha": {
+      "begins": "9:08 PM",
+      "jamaat": "9:18 PM"
+    }
+  },
+  "2026-04-04": {
+    "fajr": {
+      "begins": "4:50 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:30 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:37 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:50 PM",
+      "jamaat": "7:50 PM"
+    },
+    "isha": {
+      "begins": "9:10 PM",
+      "jamaat": "9:20 PM"
+    }
+  },
+  "2026-04-05": {
+    "fajr": {
+      "begins": "4:47 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:27 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:39 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:52 PM",
+      "jamaat": "7:52 PM"
+    },
+    "isha": {
+      "begins": "9:12 PM",
+      "jamaat": "9:22 PM"
+    }
+  },
+  "2026-04-06": {
+    "fajr": {
+      "begins": "4:45 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:25 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:40 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:54 PM",
+      "jamaat": "7:54 PM"
+    },
+    "isha": {
+      "begins": "9:14 PM",
+      "jamaat": "9:24 PM"
+    }
+  },
+  "2026-04-07": {
+    "fajr": {
+      "begins": "4:42 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:22 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:41 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:56 PM",
+      "jamaat": "7:56 PM"
+    },
+    "isha": {
+      "begins": "9:16 PM",
+      "jamaat": "9:26 PM"
+    }
+  },
+  "2026-04-08": {
+    "fajr": {
+      "begins": "4:40 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:20 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:43 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:58 PM",
+      "jamaat": "7:58 PM"
+    },
+    "isha": {
+      "begins": "9:18 PM",
+      "jamaat": "9:28 PM"
+    }
+  },
+  "2026-04-09": {
+    "fajr": {
+      "begins": "4:37 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:17 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:44 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:59 PM",
+      "jamaat": "7:59 PM"
+    },
+    "isha": {
+      "begins": "9:19 PM",
+      "jamaat": "9:29 PM"
+    }
+  },
+  "2026-04-10": {
+    "fajr": {
+      "begins": "4:35 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:15 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:45 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:01 PM",
+      "jamaat": "8:01 PM"
+    },
+    "isha": {
+      "begins": "9:21 PM",
+      "jamaat": "9:31 PM"
+    }
+  },
+  "2026-04-11": {
+    "fajr": {
+      "begins": "4:33 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:13 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:47 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:03 PM",
+      "jamaat": "8:03 PM"
+    },
+    "isha": {
+      "begins": "9:23 PM",
+      "jamaat": "9:33 PM"
+    }
+  },
+  "2026-04-12": {
+    "fajr": {
+      "begins": "4:30 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:10 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:48 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:05 PM",
+      "jamaat": "8:05 PM"
+    },
+    "isha": {
+      "begins": "9:25 PM",
+      "jamaat": "9:35 PM"
+    }
+  },
+  "2026-04-13": {
+    "fajr": {
+      "begins": "4:28 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:08 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:49 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:07 PM",
+      "jamaat": "8:07 PM"
+    },
+    "isha": {
+      "begins": "9:27 PM",
+      "jamaat": "9:37 PM"
+    }
+  },
+  "2026-04-14": {
+    "fajr": {
+      "begins": "4:26 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:06 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:50 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:09 PM",
+      "jamaat": "8:09 PM"
+    },
+    "isha": {
+      "begins": "9:29 PM",
+      "jamaat": "9:39 PM"
+    }
+  },
+  "2026-04-15": {
+    "fajr": {
+      "begins": "4:23 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:03 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:52 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:11 PM",
+      "jamaat": "8:11 PM"
+    },
+    "isha": {
+      "begins": "9:31 PM",
+      "jamaat": "9:41 PM"
+    }
+  },
+  "2026-04-16": {
+    "fajr": {
+      "begins": "4:21 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:01 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:53 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "8:12 PM",
+      "jamaat": "8:12 PM"
+    },
+    "isha": {
+      "begins": "9:32 PM",
+      "jamaat": "9:42 PM"
+    }
+  },
+  "2026-04-17": {
+    "fajr": {
+      "begins": "4:19 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:59 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:54 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:14 PM",
+      "jamaat": "8:14 PM"
+    },
+    "isha": {
+      "begins": "9:34 PM",
+      "jamaat": "9:44 PM"
+    }
+  },
+  "2026-04-18": {
+    "fajr": {
+      "begins": "4:16 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:56 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:56 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:16 PM",
+      "jamaat": "8:16 PM"
+    },
+    "isha": {
+      "begins": "9:36 PM",
+      "jamaat": "9:46 PM"
+    }
+  },
+  "2026-04-19": {
+    "fajr": {
+      "begins": "4:14 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:54 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:57 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:18 PM",
+      "jamaat": "8:18 PM"
+    },
+    "isha": {
+      "begins": "9:38 PM",
+      "jamaat": "9:48 PM"
+    }
+  },
+  "2026-04-20": {
+    "fajr": {
+      "begins": "4:12 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:52 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:58 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:20 PM",
+      "jamaat": "8:20 PM"
+    },
+    "isha": {
+      "begins": "9:40 PM",
+      "jamaat": "9:50 PM"
+    }
+  },
+  "2026-04-21": {
+    "fajr": {
+      "begins": "4:09 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:49 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:59 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:22 PM",
+      "jamaat": "8:22 PM"
+    },
+    "isha": {
+      "begins": "9:42 PM",
+      "jamaat": "9:52 PM"
+    }
+  },
+  "2026-04-22": {
+    "fajr": {
+      "begins": "4:07 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:47 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:00 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:24 PM",
+      "jamaat": "8:24 PM"
+    },
+    "isha": {
+      "begins": "9:44 PM",
+      "jamaat": "9:54 PM"
+    }
+  },
+  "2026-04-23": {
+    "fajr": {
+      "begins": "4:05 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:45 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:02 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:26 PM",
+      "jamaat": "8:26 PM"
+    },
+    "isha": {
+      "begins": "9:46 PM",
+      "jamaat": "9:56 PM"
+    }
+  },
+  "2026-04-24": {
+    "fajr": {
+      "begins": "4:03 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:43 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:03 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:27 PM",
+      "jamaat": "8:27 PM"
+    },
+    "isha": {
+      "begins": "9:47 PM",
+      "jamaat": "9:57 PM"
+    }
+  },
+  "2026-04-25": {
+    "fajr": {
+      "begins": "4:01 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:41 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:04 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:29 PM",
+      "jamaat": "8:29 PM"
+    },
+    "isha": {
+      "begins": "9:49 PM",
+      "jamaat": "9:59 PM"
+    }
+  },
+  "2026-04-26": {
+    "fajr": {
+      "begins": "3:58 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:38 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:05 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:31 PM",
+      "jamaat": "8:31 PM"
+    },
+    "isha": {
+      "begins": "9:51 PM",
+      "jamaat": "10:01 PM"
+    }
+  },
+  "2026-04-27": {
+    "fajr": {
+      "begins": "3:56 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:36 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:06 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:33 PM",
+      "jamaat": "8:33 PM"
+    },
+    "isha": {
+      "begins": "9:53 PM",
+      "jamaat": "10:03 PM"
+    }
+  },
+  "2026-04-28": {
+    "fajr": {
+      "begins": "3:54 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:34 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:07 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:35 PM",
+      "jamaat": "8:35 PM"
+    },
+    "isha": {
+      "begins": "9:55 PM",
+      "jamaat": "10:05 PM"
+    }
+  },
+  "2026-04-29": {
+    "fajr": {
+      "begins": "3:52 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:09 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:37 PM",
+      "jamaat": "8:37 PM"
+    },
+    "isha": {
+      "begins": "9:57 PM",
+      "jamaat": "10:07 PM"
+    }
+  },
+  "2026-04-30": {
+    "fajr": {
+      "begins": "3:50 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:30 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:10 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:38 PM",
+      "jamaat": "8:38 PM"
+    },
+    "isha": {
+      "begins": "9:58 PM",
+      "jamaat": "10:08 PM"
+    }
+  },
+  "2026-05-01": {
+    "fajr": {
+      "begins": "3:48 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:28 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:11 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:40 PM",
+      "jamaat": "8:40 PM"
+    },
+    "isha": {
+      "begins": "10:00 PM",
+      "jamaat": "10:10 PM"
+    }
+  },
+  "2026-05-02": {
+    "fajr": {
+      "begins": "3:46 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:26 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:12 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:42 PM",
+      "jamaat": "8:42 PM"
+    },
+    "isha": {
+      "begins": "10:02 PM",
+      "jamaat": "10:12 PM"
+    }
+  },
+  "2026-05-03": {
+    "fajr": {
+      "begins": "3:44 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:24 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:13 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:44 PM",
+      "jamaat": "8:44 PM"
+    },
+    "isha": {
+      "begins": "10:04 PM",
+      "jamaat": "10:14 PM"
+    }
+  },
+  "2026-05-04": {
+    "fajr": {
+      "begins": "3:42 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:22 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:14 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:46 PM",
+      "jamaat": "8:46 PM"
+    },
+    "isha": {
+      "begins": "10:06 PM",
+      "jamaat": "10:16 PM"
+    }
+  },
+  "2026-05-05": {
+    "fajr": {
+      "begins": "3:40 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:20 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:15 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:48 PM",
+      "jamaat": "8:48 PM"
+    },
+    "isha": {
+      "begins": "10:08 PM",
+      "jamaat": "10:18 PM"
+    }
+  },
+  "2026-05-06": {
+    "fajr": {
+      "begins": "3:38 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:18 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:16 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:49 PM",
+      "jamaat": "8:49 PM"
+    },
+    "isha": {
+      "begins": "10:09 PM",
+      "jamaat": "10:19 PM"
+    }
+  },
+  "2026-05-07": {
+    "fajr": {
+      "begins": "3:36 AM",
+      "jamaat": "4:15 AM"
+    },
+    "sunrise": {
+      "begins": "5:16 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:17 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:51 PM",
+      "jamaat": "8:51 PM"
+    },
+    "isha": {
+      "begins": "10:11 PM",
+      "jamaat": "10:21 PM"
+    }
+  },
+  "2026-05-08": {
+    "fajr": {
+      "begins": "3:34 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:14 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:19 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:53 PM",
+      "jamaat": "8:53 PM"
+    },
+    "isha": {
+      "begins": "10:13 PM",
+      "jamaat": "10:23 PM"
+    }
+  },
+  "2026-05-09": {
+    "fajr": {
+      "begins": "3:32 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:12 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:20 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:55 PM",
+      "jamaat": "8:55 PM"
+    },
+    "isha": {
+      "begins": "10:15 PM",
+      "jamaat": "10:25 PM"
+    }
+  },
+  "2026-05-10": {
+    "fajr": {
+      "begins": "3:30 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:10 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:21 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:56 PM",
+      "jamaat": "8:56 PM"
+    },
+    "isha": {
+      "begins": "10:16 PM",
+      "jamaat": "10:26 PM"
+    }
+  },
+  "2026-05-11": {
+    "fajr": {
+      "begins": "3:28 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:08 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:22 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:58 PM",
+      "jamaat": "8:58 PM"
+    },
+    "isha": {
+      "begins": "10:18 PM",
+      "jamaat": "10:28 PM"
+    }
+  },
+  "2026-05-12": {
+    "fajr": {
+      "begins": "3:27 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:07 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:23 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:00 PM",
+      "jamaat": "9:00 PM"
+    },
+    "isha": {
+      "begins": "10:20 PM",
+      "jamaat": "10:30 PM"
+    }
+  },
+  "2026-05-13": {
+    "fajr": {
+      "begins": "3:25 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:05 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:24 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:02 PM",
+      "jamaat": "9:02 PM"
+    },
+    "isha": {
+      "begins": "10:22 PM",
+      "jamaat": "10:32 PM"
+    }
+  },
+  "2026-05-14": {
+    "fajr": {
+      "begins": "3:23 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:03 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:25 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:03 PM",
+      "jamaat": "9:03 PM"
+    },
+    "isha": {
+      "begins": "10:23 PM",
+      "jamaat": "10:33 PM"
+    }
+  },
+  "2026-05-15": {
+    "fajr": {
+      "begins": "3:21 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:01 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:26 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:05 PM",
+      "jamaat": "9:05 PM"
+    },
+    "isha": {
+      "begins": "10:25 PM",
+      "jamaat": "10:35 PM"
+    }
+  },
+  "2026-05-16": {
+    "fajr": {
+      "begins": "3:20 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:00 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:27 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:07 PM",
+      "jamaat": "9:07 PM"
+    },
+    "isha": {
+      "begins": "10:27 PM",
+      "jamaat": "10:37 PM"
+    }
+  },
+  "2026-05-17": {
+    "fajr": {
+      "begins": "3:18 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:58 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:28 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:08 PM",
+      "jamaat": "9:08 PM"
+    },
+    "isha": {
+      "begins": "10:28 PM",
+      "jamaat": "10:38 PM"
+    }
+  },
+  "2026-05-18": {
+    "fajr": {
+      "begins": "3:17 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:57 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:29 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:10 PM",
+      "jamaat": "9:10 PM"
+    },
+    "isha": {
+      "begins": "10:30 PM",
+      "jamaat": "10:40 PM"
+    }
+  },
+  "2026-05-19": {
+    "fajr": {
+      "begins": "3:15 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:55 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:30 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:12 PM",
+      "jamaat": "9:12 PM"
+    },
+    "isha": {
+      "begins": "10:32 PM",
+      "jamaat": "10:42 PM"
+    }
+  },
+  "2026-05-20": {
+    "fajr": {
+      "begins": "3:14 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:54 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:30 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:13 PM",
+      "jamaat": "9:13 PM"
+    },
+    "isha": {
+      "begins": "10:33 PM",
+      "jamaat": "10:43 PM"
+    }
+  },
+  "2026-05-21": {
+    "fajr": {
+      "begins": "3:12 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:52 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:31 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:15 PM",
+      "jamaat": "9:15 PM"
+    },
+    "isha": {
+      "begins": "10:35 PM",
+      "jamaat": "10:45 PM"
+    }
+  },
+  "2026-05-22": {
+    "fajr": {
+      "begins": "3:11 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:51 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:32 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:16 PM",
+      "jamaat": "9:16 PM"
+    },
+    "isha": {
+      "begins": "10:36 PM",
+      "jamaat": "10:46 PM"
+    }
+  },
+  "2026-05-23": {
+    "fajr": {
+      "begins": "3:09 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:49 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:33 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:18 PM",
+      "jamaat": "9:18 PM"
+    },
+    "isha": {
+      "begins": "10:38 PM",
+      "jamaat": "10:48 PM"
+    }
+  },
+  "2026-05-24": {
+    "fajr": {
+      "begins": "3:08 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:48 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:34 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:19 PM",
+      "jamaat": "9:19 PM"
+    },
+    "isha": {
+      "begins": "10:39 PM",
+      "jamaat": "10:49 PM"
+    }
+  },
+  "2026-05-25": {
+    "fajr": {
+      "begins": "3:07 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:47 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:35 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:21 PM",
+      "jamaat": "9:21 PM"
+    },
+    "isha": {
+      "begins": "10:41 PM",
+      "jamaat": "10:51 PM"
+    }
+  },
+  "2026-05-26": {
+    "fajr": {
+      "begins": "3:05 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:45 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:36 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:22 PM",
+      "jamaat": "9:22 PM"
+    },
+    "isha": {
+      "begins": "10:42 PM",
+      "jamaat": "10:52 PM"
+    }
+  },
+  "2026-05-27": {
+    "fajr": {
+      "begins": "3:04 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:44 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:36 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:24 PM",
+      "jamaat": "9:24 PM"
+    },
+    "isha": {
+      "begins": "10:44 PM",
+      "jamaat": "10:54 PM"
+    }
+  },
+  "2026-05-28": {
+    "fajr": {
+      "begins": "3:03 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:43 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:37 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:25 PM",
+      "jamaat": "9:25 PM"
+    },
+    "isha": {
+      "begins": "10:45 PM",
+      "jamaat": "10:55 PM"
+    }
+  },
+  "2026-05-29": {
+    "fajr": {
+      "begins": "3:02 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:42 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:38 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:26 PM",
+      "jamaat": "9:26 PM"
+    },
+    "isha": {
+      "begins": "10:46 PM",
+      "jamaat": "10:56 PM"
+    }
+  },
+  "2026-05-30": {
+    "fajr": {
+      "begins": "3:01 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:41 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:39 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:28 PM",
+      "jamaat": "9:28 PM"
+    },
+    "isha": {
+      "begins": "10:48 PM",
+      "jamaat": "10:58 PM"
+    }
+  },
+  "2026-05-31": {
+    "fajr": {
+      "begins": "3:00 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:40 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:40 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:29 PM",
+      "jamaat": "9:29 PM"
+    },
+    "isha": {
+      "begins": "10:49 PM",
+      "jamaat": "10:59 PM"
+    }
+  },
+  "2026-06-01": {
+    "fajr": {
+      "begins": "2:59 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:39 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:40 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:30 PM",
+      "jamaat": "9:30 PM"
+    },
+    "isha": {
+      "begins": "10:50 PM",
+      "jamaat": "11:00 PM"
+    }
+  },
+  "2026-06-02": {
+    "fajr": {
+      "begins": "2:58 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:38 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:41 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:31 PM",
+      "jamaat": "9:31 PM"
+    },
+    "isha": {
+      "begins": "10:51 PM",
+      "jamaat": "11:01 PM"
+    }
+  },
+  "2026-06-03": {
+    "fajr": {
+      "begins": "2:57 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:37 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:42 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:32 PM",
+      "jamaat": "9:32 PM"
+    },
+    "isha": {
+      "begins": "10:52 PM",
+      "jamaat": "11:02 PM"
+    }
+  },
+  "2026-06-04": {
+    "fajr": {
+      "begins": "2:56 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:36 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:42 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:34 PM",
+      "jamaat": "9:34 PM"
+    },
+    "isha": {
+      "begins": "10:54 PM",
+      "jamaat": "11:04 PM"
+    }
+  },
+  "2026-06-05": {
+    "fajr": {
+      "begins": "2:56 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:36 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:43 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:35 PM",
+      "jamaat": "9:35 PM"
+    },
+    "isha": {
+      "begins": "10:55 PM",
+      "jamaat": "11:05 PM"
+    }
+  },
+  "2026-06-06": {
+    "fajr": {
+      "begins": "2:55 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:35 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:44 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:36 PM",
+      "jamaat": "9:36 PM"
+    },
+    "isha": {
+      "begins": "10:56 PM",
+      "jamaat": "11:06 PM"
+    }
+  },
+  "2026-06-07": {
+    "fajr": {
+      "begins": "2:54 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:34 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:44 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:37 PM",
+      "jamaat": "9:37 PM"
+    },
+    "isha": {
+      "begins": "10:57 PM",
+      "jamaat": "11:07 PM"
+    }
+  },
+  "2026-06-08": {
+    "fajr": {
+      "begins": "2:54 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:34 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:45 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:37 PM",
+      "jamaat": "9:37 PM"
+    },
+    "isha": {
+      "begins": "10:57 PM",
+      "jamaat": "11:07 PM"
+    }
+  },
+  "2026-06-09": {
+    "fajr": {
+      "begins": "2:53 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:33 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:45 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:38 PM",
+      "jamaat": "9:38 PM"
+    },
+    "isha": {
+      "begins": "10:58 PM",
+      "jamaat": "11:08 PM"
+    }
+  },
+  "2026-06-10": {
+    "fajr": {
+      "begins": "2:53 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:33 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:46 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:39 PM",
+      "jamaat": "9:39 PM"
+    },
+    "isha": {
+      "begins": "10:59 PM",
+      "jamaat": "11:09 PM"
+    }
+  },
+  "2026-06-11": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:46 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:40 PM",
+      "jamaat": "9:40 PM"
+    },
+    "isha": {
+      "begins": "11:00 PM",
+      "jamaat": "11:10 PM"
+    }
+  },
+  "2026-06-12": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:47 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:41 PM",
+      "jamaat": "9:41 PM"
+    },
+    "isha": {
+      "begins": "11:01 PM",
+      "jamaat": "11:11 PM"
+    }
+  },
+  "2026-06-13": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:47 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:41 PM",
+      "jamaat": "9:41 PM"
+    },
+    "isha": {
+      "begins": "11:01 PM",
+      "jamaat": "11:11 PM"
+    }
+  },
+  "2026-06-14": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:48 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:42 PM",
+      "jamaat": "9:42 PM"
+    },
+    "isha": {
+      "begins": "11:02 PM",
+      "jamaat": "11:12 PM"
+    }
+  },
+  "2026-06-15": {
+    "fajr": {
+      "begins": "2:51 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:48 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:43 PM",
+      "jamaat": "9:43 PM"
+    },
+    "isha": {
+      "begins": "11:03 PM",
+      "jamaat": "11:13 PM"
+    }
+  },
+  "2026-06-16": {
+    "fajr": {
+      "begins": "2:51 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:43 PM",
+      "jamaat": "9:43 PM"
+    },
+    "isha": {
+      "begins": "11:03 PM",
+      "jamaat": "11:13 PM"
+    }
+  },
+  "2026-06-17": {
+    "fajr": {
+      "begins": "2:51 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:43 PM",
+      "jamaat": "9:43 PM"
+    },
+    "isha": {
+      "begins": "11:03 PM",
+      "jamaat": "11:13 PM"
+    }
+  },
+  "2026-06-18": {
+    "fajr": {
+      "begins": "2:51 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:44 PM",
+      "jamaat": "9:44 PM"
+    },
+    "isha": {
+      "begins": "11:04 PM",
+      "jamaat": "11:14 PM"
+    }
+  },
+  "2026-06-19": {
+    "fajr": {
+      "begins": "2:51 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:44 PM",
+      "jamaat": "9:44 PM"
+    },
+    "isha": {
+      "begins": "11:04 PM",
+      "jamaat": "11:14 PM"
+    }
+  },
+  "2026-06-20": {
+    "fajr": {
+      "begins": "2:51 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:44 PM",
+      "jamaat": "9:44 PM"
+    },
+    "isha": {
+      "begins": "11:04 PM",
+      "jamaat": "11:14 PM"
+    }
+  },
+  "2026-06-21": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-22": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-23": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-24": {
+    "fajr": {
+      "begins": "2:52 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-25": {
+    "fajr": {
+      "begins": "2:53 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:33 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-26": {
+    "fajr": {
+      "begins": "2:53 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:33 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-27": {
+    "fajr": {
+      "begins": "2:54 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:34 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-28": {
+    "fajr": {
+      "begins": "2:54 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:34 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:45 PM",
+      "jamaat": "9:45 PM"
+    },
+    "isha": {
+      "begins": "11:05 PM",
+      "jamaat": "11:15 PM"
+    }
+  },
+  "2026-06-29": {
+    "fajr": {
+      "begins": "2:55 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:35 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:44 PM",
+      "jamaat": "9:44 PM"
+    },
+    "isha": {
+      "begins": "11:04 PM",
+      "jamaat": "11:14 PM"
+    }
+  },
+  "2026-06-30": {
+    "fajr": {
+      "begins": "2:56 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:36 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:44 PM",
+      "jamaat": "9:44 PM"
+    },
+    "isha": {
+      "begins": "11:04 PM",
+      "jamaat": "11:14 PM"
+    }
+  },
+  "2026-07-01": {
+    "fajr": {
+      "begins": "2:56 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:36 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:44 PM",
+      "jamaat": "9:44 PM"
+    },
+    "isha": {
+      "begins": "11:04 PM",
+      "jamaat": "11:14 PM"
+    }
+  },
+  "2026-07-02": {
+    "fajr": {
+      "begins": "2:57 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:37 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:51 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:43 PM",
+      "jamaat": "9:43 PM"
+    },
+    "isha": {
+      "begins": "11:03 PM",
+      "jamaat": "11:13 PM"
+    }
+  },
+  "2026-07-03": {
+    "fajr": {
+      "begins": "2:58 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:38 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:43 PM",
+      "jamaat": "9:43 PM"
+    },
+    "isha": {
+      "begins": "11:03 PM",
+      "jamaat": "11:13 PM"
+    }
+  },
+  "2026-07-04": {
+    "fajr": {
+      "begins": "2:59 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:39 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:42 PM",
+      "jamaat": "9:42 PM"
+    },
+    "isha": {
+      "begins": "11:02 PM",
+      "jamaat": "11:12 PM"
+    }
+  },
+  "2026-07-05": {
+    "fajr": {
+      "begins": "3:00 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:40 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:42 PM",
+      "jamaat": "9:42 PM"
+    },
+    "isha": {
+      "begins": "11:02 PM",
+      "jamaat": "11:12 PM"
+    }
+  },
+  "2026-07-06": {
+    "fajr": {
+      "begins": "3:01 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:41 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:41 PM",
+      "jamaat": "9:41 PM"
+    },
+    "isha": {
+      "begins": "11:01 PM",
+      "jamaat": "11:11 PM"
+    }
+  },
+  "2026-07-07": {
+    "fajr": {
+      "begins": "3:02 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:42 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:50 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:40 PM",
+      "jamaat": "9:40 PM"
+    },
+    "isha": {
+      "begins": "11:00 PM",
+      "jamaat": "11:10 PM"
+    }
+  },
+  "2026-07-08": {
+    "fajr": {
+      "begins": "3:03 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:43 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:39 PM",
+      "jamaat": "9:39 PM"
+    },
+    "isha": {
+      "begins": "10:59 PM",
+      "jamaat": "11:09 PM"
+    }
+  },
+  "2026-07-09": {
+    "fajr": {
+      "begins": "3:04 AM",
+      "jamaat": "3:15 AM"
+    },
+    "sunrise": {
+      "begins": "4:44 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:39 PM",
+      "jamaat": "9:39 PM"
+    },
+    "isha": {
+      "begins": "10:59 PM",
+      "jamaat": "11:09 PM"
+    }
+  },
+  "2026-07-10": {
+    "fajr": {
+      "begins": "3:05 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:45 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:49 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:38 PM",
+      "jamaat": "9:38 PM"
+    },
+    "isha": {
+      "begins": "10:58 PM",
+      "jamaat": "11:08 PM"
+    }
+  },
+  "2026-07-11": {
+    "fajr": {
+      "begins": "3:06 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:46 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:48 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:37 PM",
+      "jamaat": "9:37 PM"
+    },
+    "isha": {
+      "begins": "10:57 PM",
+      "jamaat": "11:07 PM"
+    }
+  },
+  "2026-07-12": {
+    "fajr": {
+      "begins": "3:07 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:47 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:48 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:36 PM",
+      "jamaat": "9:36 PM"
+    },
+    "isha": {
+      "begins": "10:56 PM",
+      "jamaat": "11:06 PM"
+    }
+  },
+  "2026-07-13": {
+    "fajr": {
+      "begins": "3:09 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:49 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:47 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:35 PM",
+      "jamaat": "9:35 PM"
+    },
+    "isha": {
+      "begins": "10:55 PM",
+      "jamaat": "11:05 PM"
+    }
+  },
+  "2026-07-14": {
+    "fajr": {
+      "begins": "3:10 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:50 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:47 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:34 PM",
+      "jamaat": "9:34 PM"
+    },
+    "isha": {
+      "begins": "10:54 PM",
+      "jamaat": "11:04 PM"
+    }
+  },
+  "2026-07-15": {
+    "fajr": {
+      "begins": "3:11 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:51 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:46 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:33 PM",
+      "jamaat": "9:33 PM"
+    },
+    "isha": {
+      "begins": "10:53 PM",
+      "jamaat": "11:03 PM"
+    }
+  },
+  "2026-07-16": {
+    "fajr": {
+      "begins": "3:13 AM",
+      "jamaat": "3:30 AM"
+    },
+    "sunrise": {
+      "begins": "4:53 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:46 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:31 PM",
+      "jamaat": "9:31 PM"
+    },
+    "isha": {
+      "begins": "10:51 PM",
+      "jamaat": "11:01 PM"
+    }
+  },
+  "2026-07-17": {
+    "fajr": {
+      "begins": "3:14 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "4:54 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:45 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:30 PM",
+      "jamaat": "9:30 PM"
+    },
+    "isha": {
+      "begins": "10:50 PM",
+      "jamaat": "11:00 PM"
+    }
+  },
+  "2026-07-18": {
+    "fajr": {
+      "begins": "3:15 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "4:55 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:44 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:29 PM",
+      "jamaat": "9:29 PM"
+    },
+    "isha": {
+      "begins": "10:49 PM",
+      "jamaat": "10:59 PM"
+    }
+  },
+  "2026-07-19": {
+    "fajr": {
+      "begins": "3:17 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "4:57 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:44 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:28 PM",
+      "jamaat": "9:28 PM"
+    },
+    "isha": {
+      "begins": "10:48 PM",
+      "jamaat": "10:58 PM"
+    }
+  },
+  "2026-07-20": {
+    "fajr": {
+      "begins": "3:18 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "4:58 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:43 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:26 PM",
+      "jamaat": "9:26 PM"
+    },
+    "isha": {
+      "begins": "10:46 PM",
+      "jamaat": "10:56 PM"
+    }
+  },
+  "2026-07-21": {
+    "fajr": {
+      "begins": "3:20 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:00 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:42 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:25 PM",
+      "jamaat": "9:25 PM"
+    },
+    "isha": {
+      "begins": "10:45 PM",
+      "jamaat": "10:55 PM"
+    }
+  },
+  "2026-07-22": {
+    "fajr": {
+      "begins": "3:21 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:01 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:41 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:23 PM",
+      "jamaat": "9:23 PM"
+    },
+    "isha": {
+      "begins": "10:43 PM",
+      "jamaat": "10:53 PM"
+    }
+  },
+  "2026-07-23": {
+    "fajr": {
+      "begins": "3:23 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:03 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:41 PM",
+      "jamaat": "7:00 PM"
+    },
+    "maghrib": {
+      "begins": "9:22 PM",
+      "jamaat": "9:22 PM"
+    },
+    "isha": {
+      "begins": "10:42 PM",
+      "jamaat": "10:52 PM"
+    }
+  },
+  "2026-07-24": {
+    "fajr": {
+      "begins": "3:24 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:04 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:40 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:20 PM",
+      "jamaat": "9:20 PM"
+    },
+    "isha": {
+      "begins": "10:40 PM",
+      "jamaat": "10:50 PM"
+    }
+  },
+  "2026-07-25": {
+    "fajr": {
+      "begins": "3:26 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:06 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:39 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:19 PM",
+      "jamaat": "9:19 PM"
+    },
+    "isha": {
+      "begins": "10:39 PM",
+      "jamaat": "10:49 PM"
+    }
+  },
+  "2026-07-26": {
+    "fajr": {
+      "begins": "3:27 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:07 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:38 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:17 PM",
+      "jamaat": "9:17 PM"
+    },
+    "isha": {
+      "begins": "10:37 PM",
+      "jamaat": "10:47 PM"
+    }
+  },
+  "2026-07-27": {
+    "fajr": {
+      "begins": "3:29 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:09 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:37 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:16 PM",
+      "jamaat": "9:16 PM"
+    },
+    "isha": {
+      "begins": "10:36 PM",
+      "jamaat": "10:46 PM"
+    }
+  },
+  "2026-07-28": {
+    "fajr": {
+      "begins": "3:31 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:11 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:36 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:14 PM",
+      "jamaat": "9:14 PM"
+    },
+    "isha": {
+      "begins": "10:34 PM",
+      "jamaat": "10:44 PM"
+    }
+  },
+  "2026-07-29": {
+    "fajr": {
+      "begins": "3:32 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:12 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:35 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:12 PM",
+      "jamaat": "9:12 PM"
+    },
+    "isha": {
+      "begins": "10:32 PM",
+      "jamaat": "10:42 PM"
+    }
+  },
+  "2026-07-30": {
+    "fajr": {
+      "begins": "3:34 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:14 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:34 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:10 PM",
+      "jamaat": "9:10 PM"
+    },
+    "isha": {
+      "begins": "10:30 PM",
+      "jamaat": "10:40 PM"
+    }
+  },
+  "2026-07-31": {
+    "fajr": {
+      "begins": "3:36 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:16 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:33 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:09 PM",
+      "jamaat": "9:09 PM"
+    },
+    "isha": {
+      "begins": "10:29 PM",
+      "jamaat": "10:39 PM"
+    }
+  },
+  "2026-08-01": {
+    "fajr": {
+      "begins": "3:37 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:17 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:32 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:07 PM",
+      "jamaat": "9:07 PM"
+    },
+    "isha": {
+      "begins": "10:27 PM",
+      "jamaat": "10:37 PM"
+    }
+  },
+  "2026-08-02": {
+    "fajr": {
+      "begins": "3:39 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:19 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:31 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:05 PM",
+      "jamaat": "9:05 PM"
+    },
+    "isha": {
+      "begins": "10:25 PM",
+      "jamaat": "10:35 PM"
+    }
+  },
+  "2026-08-03": {
+    "fajr": {
+      "begins": "3:41 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:21 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:30 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:03 PM",
+      "jamaat": "9:03 PM"
+    },
+    "isha": {
+      "begins": "10:23 PM",
+      "jamaat": "10:33 PM"
+    }
+  },
+  "2026-08-04": {
+    "fajr": {
+      "begins": "3:42 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:22 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:29 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "9:01 PM",
+      "jamaat": "9:01 PM"
+    },
+    "isha": {
+      "begins": "10:21 PM",
+      "jamaat": "10:31 PM"
+    }
+  },
+  "2026-08-05": {
+    "fajr": {
+      "begins": "3:44 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:24 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:27 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:59 PM",
+      "jamaat": "8:59 PM"
+    },
+    "isha": {
+      "begins": "10:19 PM",
+      "jamaat": "10:29 PM"
+    }
+  },
+  "2026-08-06": {
+    "fajr": {
+      "begins": "3:46 AM",
+      "jamaat": "4:00 AM"
+    },
+    "sunrise": {
+      "begins": "5:26 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:26 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:57 PM",
+      "jamaat": "8:57 PM"
+    },
+    "isha": {
+      "begins": "10:17 PM",
+      "jamaat": "10:27 PM"
+    }
+  },
+  "2026-08-07": {
+    "fajr": {
+      "begins": "3:48 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:28 AM"
+    },
+    "dhuhr": {
+      "begins": "1:20 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:25 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:55 PM",
+      "jamaat": "8:55 PM"
+    },
+    "isha": {
+      "begins": "10:15 PM",
+      "jamaat": "10:25 PM"
+    }
+  },
+  "2026-08-08": {
+    "fajr": {
+      "begins": "3:49 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:29 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:24 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:53 PM",
+      "jamaat": "8:53 PM"
+    },
+    "isha": {
+      "begins": "10:13 PM",
+      "jamaat": "10:23 PM"
+    }
+  },
+  "2026-08-09": {
+    "fajr": {
+      "begins": "3:51 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:22 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:51 PM",
+      "jamaat": "8:51 PM"
+    },
+    "isha": {
+      "begins": "10:11 PM",
+      "jamaat": "10:21 PM"
+    }
+  },
+  "2026-08-10": {
+    "fajr": {
+      "begins": "3:53 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:33 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:21 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:49 PM",
+      "jamaat": "8:49 PM"
+    },
+    "isha": {
+      "begins": "10:09 PM",
+      "jamaat": "10:19 PM"
+    }
+  },
+  "2026-08-11": {
+    "fajr": {
+      "begins": "3:55 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:35 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:20 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:47 PM",
+      "jamaat": "8:47 PM"
+    },
+    "isha": {
+      "begins": "10:07 PM",
+      "jamaat": "10:17 PM"
+    }
+  },
+  "2026-08-12": {
+    "fajr": {
+      "begins": "3:56 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:36 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:18 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:45 PM",
+      "jamaat": "8:45 PM"
+    },
+    "isha": {
+      "begins": "10:05 PM",
+      "jamaat": "10:15 PM"
+    }
+  },
+  "2026-08-13": {
+    "fajr": {
+      "begins": "3:58 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:38 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:17 PM",
+      "jamaat": "6:45 PM"
+    },
+    "maghrib": {
+      "begins": "8:43 PM",
+      "jamaat": "8:43 PM"
+    },
+    "isha": {
+      "begins": "10:03 PM",
+      "jamaat": "10:13 PM"
+    }
+  },
+  "2026-08-14": {
+    "fajr": {
+      "begins": "4:00 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:40 AM"
+    },
+    "dhuhr": {
+      "begins": "1:19 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:15 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:41 PM",
+      "jamaat": "8:41 PM"
+    },
+    "isha": {
+      "begins": "10:01 PM",
+      "jamaat": "10:11 PM"
+    }
+  },
+  "2026-08-15": {
+    "fajr": {
+      "begins": "4:02 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:42 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:14 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:39 PM",
+      "jamaat": "8:39 PM"
+    },
+    "isha": {
+      "begins": "9:59 PM",
+      "jamaat": "10:09 PM"
+    }
+  },
+  "2026-08-16": {
+    "fajr": {
+      "begins": "4:04 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:44 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:12 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:36 PM",
+      "jamaat": "8:36 PM"
+    },
+    "isha": {
+      "begins": "9:56 PM",
+      "jamaat": "10:06 PM"
+    }
+  },
+  "2026-08-17": {
+    "fajr": {
+      "begins": "4:05 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:45 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:11 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:34 PM",
+      "jamaat": "8:34 PM"
+    },
+    "isha": {
+      "begins": "9:54 PM",
+      "jamaat": "10:04 PM"
+    }
+  },
+  "2026-08-18": {
+    "fajr": {
+      "begins": "4:07 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:47 AM"
+    },
+    "dhuhr": {
+      "begins": "1:18 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:09 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:32 PM",
+      "jamaat": "8:32 PM"
+    },
+    "isha": {
+      "begins": "9:52 PM",
+      "jamaat": "10:02 PM"
+    }
+  },
+  "2026-08-19": {
+    "fajr": {
+      "begins": "4:09 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:49 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:08 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:30 PM",
+      "jamaat": "8:30 PM"
+    },
+    "isha": {
+      "begins": "9:50 PM",
+      "jamaat": "10:00 PM"
+    }
+  },
+  "2026-08-20": {
+    "fajr": {
+      "begins": "4:11 AM",
+      "jamaat": "4:30 AM"
+    },
+    "sunrise": {
+      "begins": "5:51 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:06 PM",
+      "jamaat": "6:30 PM"
+    },
+    "maghrib": {
+      "begins": "8:28 PM",
+      "jamaat": "8:28 PM"
+    },
+    "isha": {
+      "begins": "9:48 PM",
+      "jamaat": "9:58 PM"
+    }
+  },
+  "2026-08-21": {
+    "fajr": {
+      "begins": "4:12 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:52 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "6:05 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:25 PM",
+      "jamaat": "8:25 PM"
+    },
+    "isha": {
+      "begins": "9:45 PM",
+      "jamaat": "9:55 PM"
+    }
+  },
+  "2026-08-22": {
+    "fajr": {
+      "begins": "4:14 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:54 AM"
+    },
+    "dhuhr": {
+      "begins": "1:17 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:03 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:23 PM",
+      "jamaat": "8:23 PM"
+    },
+    "isha": {
+      "begins": "9:43 PM",
+      "jamaat": "9:53 PM"
+    }
+  },
+  "2026-08-23": {
+    "fajr": {
+      "begins": "4:16 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:56 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:01 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:21 PM",
+      "jamaat": "8:21 PM"
+    },
+    "isha": {
+      "begins": "9:41 PM",
+      "jamaat": "9:51 PM"
+    }
+  },
+  "2026-08-24": {
+    "fajr": {
+      "begins": "4:18 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "5:58 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "6:00 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:18 PM",
+      "jamaat": "8:18 PM"
+    },
+    "isha": {
+      "begins": "9:38 PM",
+      "jamaat": "9:48 PM"
+    }
+  },
+  "2026-08-25": {
+    "fajr": {
+      "begins": "4:20 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:00 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:58 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:16 PM",
+      "jamaat": "8:16 PM"
+    },
+    "isha": {
+      "begins": "9:29 PM",
+      "jamaat": "9:39 PM"
+    }
+  },
+  "2026-08-26": {
+    "fajr": {
+      "begins": "4:21 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:01 AM"
+    },
+    "dhuhr": {
+      "begins": "1:16 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:56 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:14 PM",
+      "jamaat": "8:14 PM"
+    },
+    "isha": {
+      "begins": "9:28 PM",
+      "jamaat": "9:38 PM"
+    }
+  },
+  "2026-08-27": {
+    "fajr": {
+      "begins": "4:23 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:03 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:54 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:11 PM",
+      "jamaat": "8:11 PM"
+    },
+    "isha": {
+      "begins": "9:31 PM",
+      "jamaat": "9:41 PM"
+    }
+  },
+  "2026-08-28": {
+    "fajr": {
+      "begins": "4:25 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:05 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:53 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:09 PM",
+      "jamaat": "8:09 PM"
+    },
+    "isha": {
+      "begins": "9:29 PM",
+      "jamaat": "9:39 PM"
+    }
+  },
+  "2026-08-29": {
+    "fajr": {
+      "begins": "4:27 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:07 AM"
+    },
+    "dhuhr": {
+      "begins": "1:15 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:51 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:07 PM",
+      "jamaat": "8:07 PM"
+    },
+    "isha": {
+      "begins": "9:27 PM",
+      "jamaat": "9:37 PM"
+    }
+  },
+  "2026-08-30": {
+    "fajr": {
+      "begins": "4:28 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:08 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:49 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:04 PM",
+      "jamaat": "8:04 PM"
+    },
+    "isha": {
+      "begins": "9:24 PM",
+      "jamaat": "9:34 PM"
+    }
+  },
+  "2026-08-31": {
+    "fajr": {
+      "begins": "4:30 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:10 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:47 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "8:02 PM",
+      "jamaat": "8:02 PM"
+    },
+    "isha": {
+      "begins": "9:22 PM",
+      "jamaat": "9:32 PM"
+    }
+  },
+  "2026-09-01": {
+    "fajr": {
+      "begins": "4:32 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:12 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:45 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "7:59 PM",
+      "jamaat": "7:59 PM"
+    },
+    "isha": {
+      "begins": "9:19 PM",
+      "jamaat": "9:29 PM"
+    }
+  },
+  "2026-09-02": {
+    "fajr": {
+      "begins": "4:34 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:14 AM"
+    },
+    "dhuhr": {
+      "begins": "1:14 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:43 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "7:57 PM",
+      "jamaat": "7:57 PM"
+    },
+    "isha": {
+      "begins": "9:17 PM",
+      "jamaat": "9:27 PM"
+    }
+  },
+  "2026-09-03": {
+    "fajr": {
+      "begins": "4:36 AM",
+      "jamaat": "4:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:16 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:42 PM",
+      "jamaat": "6:15 PM"
+    },
+    "maghrib": {
+      "begins": "7:55 PM",
+      "jamaat": "7:55 PM"
+    },
+    "isha": {
+      "begins": "9:15 PM",
+      "jamaat": "9:25 PM"
+    }
+  },
+  "2026-09-04": {
+    "fajr": {
+      "begins": "4:37 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:17 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:40 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:52 PM",
+      "jamaat": "7:52 PM"
+    },
+    "isha": {
+      "begins": "9:12 PM",
+      "jamaat": "9:22 PM"
+    }
+  },
+  "2026-09-05": {
+    "fajr": {
+      "begins": "4:39 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:19 AM"
+    },
+    "dhuhr": {
+      "begins": "1:13 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:38 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:50 PM",
+      "jamaat": "7:50 PM"
+    },
+    "isha": {
+      "begins": "9:10 PM",
+      "jamaat": "9:20 PM"
+    }
+  },
+  "2026-09-06": {
+    "fajr": {
+      "begins": "4:41 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:21 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:36 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:47 PM",
+      "jamaat": "7:47 PM"
+    },
+    "isha": {
+      "begins": "9:07 PM",
+      "jamaat": "9:17 PM"
+    }
+  },
+  "2026-09-07": {
+    "fajr": {
+      "begins": "4:43 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:23 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:34 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:45 PM",
+      "jamaat": "7:45 PM"
+    },
+    "isha": {
+      "begins": "9:05 PM",
+      "jamaat": "9:15 PM"
+    }
+  },
+  "2026-09-08": {
+    "fajr": {
+      "begins": "4:44 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:24 AM"
+    },
+    "dhuhr": {
+      "begins": "1:12 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:32 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:42 PM",
+      "jamaat": "7:42 PM"
+    },
+    "isha": {
+      "begins": "9:02 PM",
+      "jamaat": "9:12 PM"
+    }
+  },
+  "2026-09-09": {
+    "fajr": {
+      "begins": "4:46 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:26 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:30 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:40 PM",
+      "jamaat": "7:40 PM"
+    },
+    "isha": {
+      "begins": "9:00 PM",
+      "jamaat": "9:10 PM"
+    }
+  },
+  "2026-09-10": {
+    "fajr": {
+      "begins": "4:48 AM",
+      "jamaat": "5:00 AM"
+    },
+    "sunrise": {
+      "begins": "6:28 AM"
+    },
+    "dhuhr": {
+      "begins": "1:11 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:28 PM",
+      "jamaat": "6:00 PM"
+    },
+    "maghrib": {
+      "begins": "7:37 PM",
+      "jamaat": "7:37 PM"
+    },
+    "isha": {
+      "begins": "8:57 PM",
+      "jamaat": "9:07 PM"
+    }
+  },
+  "2026-09-11": {
+    "fajr": {
+      "begins": "4:50 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:30 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:26 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:35 PM",
+      "jamaat": "7:35 PM"
+    },
+    "isha": {
+      "begins": "8:55 PM",
+      "jamaat": "9:05 PM"
+    }
+  },
+  "2026-09-12": {
+    "fajr": {
+      "begins": "4:52 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:32 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:24 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:32 PM",
+      "jamaat": "7:32 PM"
+    },
+    "isha": {
+      "begins": "8:52 PM",
+      "jamaat": "9:02 PM"
+    }
+  },
+  "2026-09-13": {
+    "fajr": {
+      "begins": "4:53 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:33 AM"
+    },
+    "dhuhr": {
+      "begins": "1:10 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:22 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:30 PM",
+      "jamaat": "7:30 PM"
+    },
+    "isha": {
+      "begins": "8:50 PM",
+      "jamaat": "9:00 PM"
+    }
+  },
+  "2026-09-14": {
+    "fajr": {
+      "begins": "4:55 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:35 AM"
+    },
+    "dhuhr": {
+      "begins": "1:09 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:20 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:28 PM",
+      "jamaat": "7:28 PM"
+    },
+    "isha": {
+      "begins": "8:48 PM",
+      "jamaat": "8:58 PM"
+    }
+  },
+  "2026-09-15": {
+    "fajr": {
+      "begins": "4:57 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:37 AM"
+    },
+    "dhuhr": {
+      "begins": "1:09 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:18 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:25 PM",
+      "jamaat": "7:25 PM"
+    },
+    "isha": {
+      "begins": "8:45 PM",
+      "jamaat": "8:55 PM"
+    }
+  },
+  "2026-09-16": {
+    "fajr": {
+      "begins": "4:59 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:39 AM"
+    },
+    "dhuhr": {
+      "begins": "1:09 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:16 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:23 PM",
+      "jamaat": "7:23 PM"
+    },
+    "isha": {
+      "begins": "8:43 PM",
+      "jamaat": "8:53 PM"
+    }
+  },
+  "2026-09-17": {
+    "fajr": {
+      "begins": "5:00 AM",
+      "jamaat": "5:15 AM"
+    },
+    "sunrise": {
+      "begins": "6:40 AM"
+    },
+    "dhuhr": {
+      "begins": "1:08 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:14 PM",
+      "jamaat": "5:45 PM"
+    },
+    "maghrib": {
+      "begins": "7:20 PM",
+      "jamaat": "7:20 PM"
+    },
+    "isha": {
+      "begins": "8:40 PM",
+      "jamaat": "8:50 PM"
+    }
+  },
+  "2026-09-18": {
+    "fajr": {
+      "begins": "5:02 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:42 AM"
+    },
+    "dhuhr": {
+      "begins": "1:08 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "5:12 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:18 PM",
+      "jamaat": "7:18 PM"
+    },
+    "isha": {
+      "begins": "8:38 PM",
+      "jamaat": "8:48 PM"
+    }
+  },
+  "2026-09-19": {
+    "fajr": {
+      "begins": "5:04 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:44 AM"
+    },
+    "dhuhr": {
+      "begins": "1:08 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:10 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:15 PM",
+      "jamaat": "7:15 PM"
+    },
+    "isha": {
+      "begins": "8:35 PM",
+      "jamaat": "8:45 PM"
+    }
+  },
+  "2026-09-20": {
+    "fajr": {
+      "begins": "5:06 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:46 AM"
+    },
+    "dhuhr": {
+      "begins": "1:07 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:08 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:13 PM",
+      "jamaat": "7:13 PM"
+    },
+    "isha": {
+      "begins": "8:33 PM",
+      "jamaat": "8:43 PM"
+    }
+  },
+  "2026-09-21": {
+    "fajr": {
+      "begins": "5:08 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:48 AM"
+    },
+    "dhuhr": {
+      "begins": "1:07 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:06 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:10 PM",
+      "jamaat": "7:10 PM"
+    },
+    "isha": {
+      "begins": "8:30 PM",
+      "jamaat": "8:40 PM"
+    }
+  },
+  "2026-09-22": {
+    "fajr": {
+      "begins": "5:09 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:49 AM"
+    },
+    "dhuhr": {
+      "begins": "1:07 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:03 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:08 PM",
+      "jamaat": "7:08 PM"
+    },
+    "isha": {
+      "begins": "8:28 PM",
+      "jamaat": "8:38 PM"
+    }
+  },
+  "2026-09-23": {
+    "fajr": {
+      "begins": "5:11 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:51 AM"
+    },
+    "dhuhr": {
+      "begins": "1:06 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "5:01 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:05 PM",
+      "jamaat": "7:05 PM"
+    },
+    "isha": {
+      "begins": "8:25 PM",
+      "jamaat": "8:35 PM"
+    }
+  },
+  "2026-09-24": {
+    "fajr": {
+      "begins": "5:13 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:53 AM"
+    },
+    "dhuhr": {
+      "begins": "1:06 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:59 PM",
+      "jamaat": "5:30 PM"
+    },
+    "maghrib": {
+      "begins": "7:03 PM",
+      "jamaat": "7:03 PM"
+    },
+    "isha": {
+      "begins": "8:23 PM",
+      "jamaat": "8:33 PM"
+    }
+  },
+  "2026-09-25": {
+    "fajr": {
+      "begins": "5:15 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:55 AM"
+    },
+    "dhuhr": {
+      "begins": "1:06 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "4:57 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "7:00 PM",
+      "jamaat": "7:00 PM"
+    },
+    "isha": {
+      "begins": "8:20 PM",
+      "jamaat": "8:30 PM"
+    }
+  },
+  "2026-09-26": {
+    "fajr": {
+      "begins": "5:17 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:57 AM"
+    },
+    "dhuhr": {
+      "begins": "1:05 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:55 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "6:58 PM",
+      "jamaat": "6:58 PM"
+    },
+    "isha": {
+      "begins": "8:18 PM",
+      "jamaat": "8:28 PM"
+    }
+  },
+  "2026-09-27": {
+    "fajr": {
+      "begins": "5:18 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:58 AM"
+    },
+    "dhuhr": {
+      "begins": "1:05 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:53 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "6:55 PM",
+      "jamaat": "6:55 PM"
+    },
+    "isha": {
+      "begins": "8:15 PM",
+      "jamaat": "8:25 PM"
+    }
+  },
+  "2026-09-28": {
+    "fajr": {
+      "begins": "5:20 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:00 AM"
+    },
+    "dhuhr": {
+      "begins": "1:04 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:51 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "6:53 PM",
+      "jamaat": "6:53 PM"
+    },
+    "isha": {
+      "begins": "8:13 PM",
+      "jamaat": "8:23 PM"
+    }
+  },
+  "2026-09-29": {
+    "fajr": {
+      "begins": "5:22 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:02 AM"
+    },
+    "dhuhr": {
+      "begins": "1:04 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:48 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "6:50 PM",
+      "jamaat": "6:50 PM"
+    },
+    "isha": {
+      "begins": "8:10 PM",
+      "jamaat": "8:20 PM"
+    }
+  },
+  "2026-09-30": {
+    "fajr": {
+      "begins": "5:24 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:04 AM"
+    },
+    "dhuhr": {
+      "begins": "1:04 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:46 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "6:48 PM",
+      "jamaat": "6:48 PM"
+    },
+    "isha": {
+      "begins": "8:08 PM",
+      "jamaat": "8:18 PM"
+    }
+  },
+  "2026-10-01": {
+    "fajr": {
+      "begins": "5:26 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:06 AM"
+    },
+    "dhuhr": {
+      "begins": "1:03 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:44 PM",
+      "jamaat": "5:15 PM"
+    },
+    "maghrib": {
+      "begins": "6:45 PM",
+      "jamaat": "6:45 PM"
+    },
+    "isha": {
+      "begins": "8:05 PM",
+      "jamaat": "8:15 PM"
+    }
+  },
+  "2026-10-02": {
+    "fajr": {
+      "begins": "5:27 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:07 AM"
+    },
+    "dhuhr": {
+      "begins": "1:03 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "4:42 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:43 PM",
+      "jamaat": "6:43 PM"
+    },
+    "isha": {
+      "begins": "8:03 PM",
+      "jamaat": "8:13 PM"
+    }
+  },
+  "2026-10-03": {
+    "fajr": {
+      "begins": "5:29 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:09 AM"
+    },
+    "dhuhr": {
+      "begins": "1:03 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:40 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:40 PM",
+      "jamaat": "6:40 PM"
+    },
+    "isha": {
+      "begins": "8:00 PM",
+      "jamaat": "8:10 PM"
+    }
+  },
+  "2026-10-04": {
+    "fajr": {
+      "begins": "5:31 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:11 AM"
+    },
+    "dhuhr": {
+      "begins": "1:03 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:38 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:38 PM",
+      "jamaat": "6:38 PM"
+    },
+    "isha": {
+      "begins": "7:58 PM",
+      "jamaat": "8:08 PM"
+    }
+  },
+  "2026-10-05": {
+    "fajr": {
+      "begins": "5:33 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:13 AM"
+    },
+    "dhuhr": {
+      "begins": "1:02 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:36 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:36 PM",
+      "jamaat": "6:36 PM"
+    },
+    "isha": {
+      "begins": "7:56 PM",
+      "jamaat": "8:06 PM"
+    }
+  },
+  "2026-10-06": {
+    "fajr": {
+      "begins": "5:35 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:15 AM"
+    },
+    "dhuhr": {
+      "begins": "1:02 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:33 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:33 PM",
+      "jamaat": "6:33 PM"
+    },
+    "isha": {
+      "begins": "7:53 PM",
+      "jamaat": "8:03 PM"
+    }
+  },
+  "2026-10-07": {
+    "fajr": {
+      "begins": "5:37 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:17 AM"
+    },
+    "dhuhr": {
+      "begins": "1:02 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:31 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:31 PM",
+      "jamaat": "6:31 PM"
+    },
+    "isha": {
+      "begins": "7:51 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-08": {
+    "fajr": {
+      "begins": "5:38 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:18 AM"
+    },
+    "dhuhr": {
+      "begins": "1:01 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:29 PM",
+      "jamaat": "5:00 PM"
+    },
+    "maghrib": {
+      "begins": "6:28 PM",
+      "jamaat": "6:28 PM"
+    },
+    "isha": {
+      "begins": "7:48 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-09": {
+    "fajr": {
+      "begins": "5:40 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:20 AM"
+    },
+    "dhuhr": {
+      "begins": "1:01 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "4:27 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:26 PM",
+      "jamaat": "6:26 PM"
+    },
+    "isha": {
+      "begins": "7:46 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-10": {
+    "fajr": {
+      "begins": "5:42 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:22 AM"
+    },
+    "dhuhr": {
+      "begins": "1:01 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:25 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:24 PM",
+      "jamaat": "6:24 PM"
+    },
+    "isha": {
+      "begins": "7:44 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-11": {
+    "fajr": {
+      "begins": "5:44 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:24 AM"
+    },
+    "dhuhr": {
+      "begins": "1:01 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:23 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:21 PM",
+      "jamaat": "6:21 PM"
+    },
+    "isha": {
+      "begins": "7:41 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-12": {
+    "fajr": {
+      "begins": "5:46 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:26 AM"
+    },
+    "dhuhr": {
+      "begins": "1:00 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:21 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:19 PM",
+      "jamaat": "6:19 PM"
+    },
+    "isha": {
+      "begins": "7:39 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-13": {
+    "fajr": {
+      "begins": "5:48 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:28 AM"
+    },
+    "dhuhr": {
+      "begins": "1:00 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:18 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:16 PM",
+      "jamaat": "6:16 PM"
+    },
+    "isha": {
+      "begins": "7:36 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-14": {
+    "fajr": {
+      "begins": "5:50 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:30 AM"
+    },
+    "dhuhr": {
+      "begins": "1:00 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:16 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:14 PM",
+      "jamaat": "6:14 PM"
+    },
+    "isha": {
+      "begins": "7:34 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-15": {
+    "fajr": {
+      "begins": "5:51 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:31 AM"
+    },
+    "dhuhr": {
+      "begins": "1:00 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:14 PM",
+      "jamaat": "4:45 PM"
+    },
+    "maghrib": {
+      "begins": "6:12 PM",
+      "jamaat": "6:12 PM"
+    },
+    "isha": {
+      "begins": "7:32 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-16": {
+    "fajr": {
+      "begins": "5:53 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:33 AM"
+    },
+    "dhuhr": {
+      "begins": "12:59 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "4:12 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:09 PM",
+      "jamaat": "6:09 PM"
+    },
+    "isha": {
+      "begins": "7:29 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-17": {
+    "fajr": {
+      "begins": "5:55 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:35 AM"
+    },
+    "dhuhr": {
+      "begins": "12:59 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:10 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:07 PM",
+      "jamaat": "6:07 PM"
+    },
+    "isha": {
+      "begins": "7:27 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-18": {
+    "fajr": {
+      "begins": "5:57 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:37 AM"
+    },
+    "dhuhr": {
+      "begins": "12:59 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:08 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:05 PM",
+      "jamaat": "6:05 PM"
+    },
+    "isha": {
+      "begins": "7:25 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-19": {
+    "fajr": {
+      "begins": "5:59 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:39 AM"
+    },
+    "dhuhr": {
+      "begins": "12:59 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:06 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:03 PM",
+      "jamaat": "6:03 PM"
+    },
+    "isha": {
+      "begins": "7:23 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-20": {
+    "fajr": {
+      "begins": "6:01 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:41 AM"
+    },
+    "dhuhr": {
+      "begins": "12:59 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:04 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "6:00 PM",
+      "jamaat": "6:00 PM"
+    },
+    "isha": {
+      "begins": "7:20 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-21": {
+    "fajr": {
+      "begins": "6:03 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:43 AM"
+    },
+    "dhuhr": {
+      "begins": "12:58 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:02 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:58 PM",
+      "jamaat": "5:58 PM"
+    },
+    "isha": {
+      "begins": "7:18 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-22": {
+    "fajr": {
+      "begins": "6:05 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:45 AM"
+    },
+    "dhuhr": {
+      "begins": "12:58 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "4:00 PM",
+      "jamaat": "4:30 PM"
+    },
+    "maghrib": {
+      "begins": "5:56 PM",
+      "jamaat": "5:56 PM"
+    },
+    "isha": {
+      "begins": "7:16 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-23": {
+    "fajr": {
+      "begins": "6:07 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:47 AM"
+    },
+    "dhuhr": {
+      "begins": "12:58 PM",
+      "jamaat": "1:30 PM"
+    },
+    "asr": {
+      "begins": "3:58 PM",
+      "jamaat": "4:15 PM"
+    },
+    "maghrib": {
+      "begins": "5:54 PM",
+      "jamaat": "5:54 PM"
+    },
+    "isha": {
+      "begins": "7:14 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-24": {
+    "fajr": {
+      "begins": "6:09 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:49 AM"
+    },
+    "dhuhr": {
+      "begins": "12:58 PM",
+      "jamaat": "1:45 PM"
+    },
+    "asr": {
+      "begins": "3:56 PM",
+      "jamaat": "4:15 PM"
+    },
+    "maghrib": {
+      "begins": "5:52 PM",
+      "jamaat": "5:52 PM"
+    },
+    "isha": {
+      "begins": "7:12 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-25": {
+    "fajr": {
+      "begins": "5:11 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:51 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:54 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:49 PM",
+      "jamaat": "4:49 PM"
+    },
+    "isha": {
+      "begins": "6:09 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-26": {
+    "fajr": {
+      "begins": "5:13 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:53 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:52 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:47 PM",
+      "jamaat": "4:47 PM"
+    },
+    "isha": {
+      "begins": "6:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-27": {
+    "fajr": {
+      "begins": "5:14 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:54 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:50 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:45 PM",
+      "jamaat": "4:45 PM"
+    },
+    "isha": {
+      "begins": "6:05 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-28": {
+    "fajr": {
+      "begins": "5:16 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:56 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:48 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:43 PM",
+      "jamaat": "4:43 PM"
+    },
+    "isha": {
+      "begins": "6:03 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-29": {
+    "fajr": {
+      "begins": "5:18 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "6:58 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:46 PM",
+      "jamaat": "3:15 PM"
+    },
+    "maghrib": {
+      "begins": "4:41 PM",
+      "jamaat": "4:41 PM"
+    },
+    "isha": {
+      "begins": "6:01 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-30": {
+    "fajr": {
+      "begins": "5:20 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:00 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:44 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:39 PM",
+      "jamaat": "4:39 PM"
+    },
+    "isha": {
+      "begins": "5:59 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-10-31": {
+    "fajr": {
+      "begins": "5:22 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:02 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:42 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:37 PM",
+      "jamaat": "4:37 PM"
+    },
+    "isha": {
+      "begins": "5:57 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-01": {
+    "fajr": {
+      "begins": "5:24 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:04 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:40 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:35 PM",
+      "jamaat": "4:35 PM"
+    },
+    "isha": {
+      "begins": "5:55 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-02": {
+    "fajr": {
+      "begins": "5:26 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:06 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:38 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:33 PM",
+      "jamaat": "4:33 PM"
+    },
+    "isha": {
+      "begins": "5:53 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-03": {
+    "fajr": {
+      "begins": "5:28 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:08 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:37 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:31 PM",
+      "jamaat": "4:31 PM"
+    },
+    "isha": {
+      "begins": "5:51 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-04": {
+    "fajr": {
+      "begins": "5:30 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:10 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:35 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:29 PM",
+      "jamaat": "4:29 PM"
+    },
+    "isha": {
+      "begins": "5:49 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-05": {
+    "fajr": {
+      "begins": "5:32 AM",
+      "jamaat": "5:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:12 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:33 PM",
+      "jamaat": "3:00 PM"
+    },
+    "maghrib": {
+      "begins": "4:27 PM",
+      "jamaat": "4:27 PM"
+    },
+    "isha": {
+      "begins": "5:47 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-06": {
+    "fajr": {
+      "begins": "5:34 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:14 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:31 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:25 PM",
+      "jamaat": "4:25 PM"
+    },
+    "isha": {
+      "begins": "5:45 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-07": {
+    "fajr": {
+      "begins": "5:36 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:16 AM"
+    },
+    "dhuhr": {
+      "begins": "11:57 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:30 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:23 PM",
+      "jamaat": "4:23 PM"
+    },
+    "isha": {
+      "begins": "5:43 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-08": {
+    "fajr": {
+      "begins": "5:38 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:18 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:28 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:22 PM",
+      "jamaat": "4:22 PM"
+    },
+    "isha": {
+      "begins": "5:42 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-09": {
+    "fajr": {
+      "begins": "5:40 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:20 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:26 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:20 PM",
+      "jamaat": "4:20 PM"
+    },
+    "isha": {
+      "begins": "5:40 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-10": {
+    "fajr": {
+      "begins": "5:42 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:22 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:25 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:18 PM",
+      "jamaat": "4:18 PM"
+    },
+    "isha": {
+      "begins": "5:38 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-11": {
+    "fajr": {
+      "begins": "5:44 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:24 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:23 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:16 PM",
+      "jamaat": "4:16 PM"
+    },
+    "isha": {
+      "begins": "5:36 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-12": {
+    "fajr": {
+      "begins": "5:46 AM",
+      "jamaat": "6:00 AM"
+    },
+    "sunrise": {
+      "begins": "7:26 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:21 PM",
+      "jamaat": "2:45 PM"
+    },
+    "maghrib": {
+      "begins": "4:15 PM",
+      "jamaat": "4:15 PM"
+    },
+    "isha": {
+      "begins": "5:35 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-13": {
+    "fajr": {
+      "begins": "5:47 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:27 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:20 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:13 PM",
+      "jamaat": "4:13 PM"
+    },
+    "isha": {
+      "begins": "5:33 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-14": {
+    "fajr": {
+      "begins": "5:49 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:29 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:18 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:12 PM",
+      "jamaat": "4:12 PM"
+    },
+    "isha": {
+      "begins": "5:32 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-15": {
+    "fajr": {
+      "begins": "5:51 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:31 AM"
+    },
+    "dhuhr": {
+      "begins": "11:58 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:17 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:10 PM",
+      "jamaat": "4:10 PM"
+    },
+    "isha": {
+      "begins": "5:30 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-16": {
+    "fajr": {
+      "begins": "5:53 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:33 AM"
+    },
+    "dhuhr": {
+      "begins": "11:59 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:16 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:08 PM",
+      "jamaat": "4:08 PM"
+    },
+    "isha": {
+      "begins": "5:28 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-17": {
+    "fajr": {
+      "begins": "5:55 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:35 AM"
+    },
+    "dhuhr": {
+      "begins": "11:59 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:14 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:07 PM",
+      "jamaat": "4:07 PM"
+    },
+    "isha": {
+      "begins": "5:27 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-18": {
+    "fajr": {
+      "begins": "5:57 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:37 AM"
+    },
+    "dhuhr": {
+      "begins": "11:59 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:13 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:06 PM",
+      "jamaat": "4:06 PM"
+    },
+    "isha": {
+      "begins": "5:26 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-19": {
+    "fajr": {
+      "begins": "5:59 AM",
+      "jamaat": "6:15 AM"
+    },
+    "sunrise": {
+      "begins": "7:39 AM"
+    },
+    "dhuhr": {
+      "begins": "11:59 AM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:12 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:04 PM",
+      "jamaat": "4:04 PM"
+    },
+    "isha": {
+      "begins": "5:24 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-20": {
+    "fajr": {
+      "begins": "6:01 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:41 AM"
+    },
+    "dhuhr": {
+      "begins": "11:59 AM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:10 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:03 PM",
+      "jamaat": "4:03 PM"
+    },
+    "isha": {
+      "begins": "5:23 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-21": {
+    "fajr": {
+      "begins": "6:02 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:42 AM"
+    },
+    "dhuhr": {
+      "begins": "12:00 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:09 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:02 PM",
+      "jamaat": "4:02 PM"
+    },
+    "isha": {
+      "begins": "5:22 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-22": {
+    "fajr": {
+      "begins": "6:04 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:44 AM"
+    },
+    "dhuhr": {
+      "begins": "12:00 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:08 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "4:00 PM",
+      "jamaat": "4:00 PM"
+    },
+    "isha": {
+      "begins": "5:20 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-23": {
+    "fajr": {
+      "begins": "6:06 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:46 AM"
+    },
+    "dhuhr": {
+      "begins": "12:00 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:07 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:59 PM",
+      "jamaat": "3:59 PM"
+    },
+    "isha": {
+      "begins": "5:19 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-24": {
+    "fajr": {
+      "begins": "6:08 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:48 AM"
+    },
+    "dhuhr": {
+      "begins": "12:00 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:06 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:58 PM",
+      "jamaat": "3:58 PM"
+    },
+    "isha": {
+      "begins": "5:18 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-25": {
+    "fajr": {
+      "begins": "6:09 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:49 AM"
+    },
+    "dhuhr": {
+      "begins": "12:01 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:05 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:57 PM",
+      "jamaat": "3:57 PM"
+    },
+    "isha": {
+      "begins": "5:17 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-26": {
+    "fajr": {
+      "begins": "6:11 AM",
+      "jamaat": "6:30 AM"
+    },
+    "sunrise": {
+      "begins": "7:51 AM"
+    },
+    "dhuhr": {
+      "begins": "12:01 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:04 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:56 PM",
+      "jamaat": "3:56 PM"
+    },
+    "isha": {
+      "begins": "5:16 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-27": {
+    "fajr": {
+      "begins": "6:13 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:53 AM"
+    },
+    "dhuhr": {
+      "begins": "12:01 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "2:03 PM",
+      "jamaat": "2:30 PM"
+    },
+    "maghrib": {
+      "begins": "3:55 PM",
+      "jamaat": "3:55 PM"
+    },
+    "isha": {
+      "begins": "5:15 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-28": {
+    "fajr": {
+      "begins": "6:14 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:54 AM"
+    },
+    "dhuhr": {
+      "begins": "12:02 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:02 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:54 PM",
+      "jamaat": "3:54 PM"
+    },
+    "isha": {
+      "begins": "5:14 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-29": {
+    "fajr": {
+      "begins": "6:16 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:56 AM"
+    },
+    "dhuhr": {
+      "begins": "12:02 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:01 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:53 PM",
+      "jamaat": "3:53 PM"
+    },
+    "isha": {
+      "begins": "5:13 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-11-30": {
+    "fajr": {
+      "begins": "6:17 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:57 AM"
+    },
+    "dhuhr": {
+      "begins": "12:02 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:00 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:52 PM",
+      "jamaat": "3:52 PM"
+    },
+    "isha": {
+      "begins": "5:12 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-01": {
+    "fajr": {
+      "begins": "6:19 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "7:59 AM"
+    },
+    "dhuhr": {
+      "begins": "12:03 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:00 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:51 PM",
+      "jamaat": "3:51 PM"
+    },
+    "isha": {
+      "begins": "5:11 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-02": {
+    "fajr": {
+      "begins": "6:21 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:01 AM"
+    },
+    "dhuhr": {
+      "begins": "12:03 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:59 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:51 PM",
+      "jamaat": "3:51 PM"
+    },
+    "isha": {
+      "begins": "5:11 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-03": {
+    "fajr": {
+      "begins": "6:22 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:02 AM"
+    },
+    "dhuhr": {
+      "begins": "12:04 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:58 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:50 PM",
+      "jamaat": "3:50 PM"
+    },
+    "isha": {
+      "begins": "5:10 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-04": {
+    "fajr": {
+      "begins": "6:23 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:03 AM"
+    },
+    "dhuhr": {
+      "begins": "12:04 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "1:58 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:49 PM",
+      "jamaat": "3:49 PM"
+    },
+    "isha": {
+      "begins": "5:09 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-05": {
+    "fajr": {
+      "begins": "6:25 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:05 AM"
+    },
+    "dhuhr": {
+      "begins": "12:04 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:57 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:49 PM",
+      "jamaat": "3:49 PM"
+    },
+    "isha": {
+      "begins": "5:09 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-06": {
+    "fajr": {
+      "begins": "6:26 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:06 AM"
+    },
+    "dhuhr": {
+      "begins": "12:05 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:57 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:48 PM",
+      "jamaat": "3:48 PM"
+    },
+    "isha": {
+      "begins": "5:08 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-07": {
+    "fajr": {
+      "begins": "6:27 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:07 AM"
+    },
+    "dhuhr": {
+      "begins": "12:05 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:57 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:48 PM",
+      "jamaat": "3:48 PM"
+    },
+    "isha": {
+      "begins": "5:08 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-08": {
+    "fajr": {
+      "begins": "6:29 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:09 AM"
+    },
+    "dhuhr": {
+      "begins": "12:06 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-09": {
+    "fajr": {
+      "begins": "6:30 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:10 AM"
+    },
+    "dhuhr": {
+      "begins": "12:06 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-10": {
+    "fajr": {
+      "begins": "6:31 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:11 AM"
+    },
+    "dhuhr": {
+      "begins": "12:07 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-11": {
+    "fajr": {
+      "begins": "6:32 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:12 AM"
+    },
+    "dhuhr": {
+      "begins": "12:07 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-12": {
+    "fajr": {
+      "begins": "6:33 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:13 AM"
+    },
+    "dhuhr": {
+      "begins": "12:08 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:55 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-13": {
+    "fajr": {
+      "begins": "6:34 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:14 AM"
+    },
+    "dhuhr": {
+      "begins": "12:08 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:55 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:46 PM",
+      "jamaat": "3:46 PM"
+    },
+    "isha": {
+      "begins": "5:06 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-14": {
+    "fajr": {
+      "begins": "6:35 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:15 AM"
+    },
+    "dhuhr": {
+      "begins": "12:08 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:55 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:46 PM",
+      "jamaat": "3:46 PM"
+    },
+    "isha": {
+      "begins": "5:06 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-15": {
+    "fajr": {
+      "begins": "6:36 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:16 AM"
+    },
+    "dhuhr": {
+      "begins": "12:09 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-16": {
+    "fajr": {
+      "begins": "6:37 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:17 AM"
+    },
+    "dhuhr": {
+      "begins": "12:09 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-17": {
+    "fajr": {
+      "begins": "6:38 AM",
+      "jamaat": "6:45 AM"
+    },
+    "sunrise": {
+      "begins": "8:18 AM"
+    },
+    "dhuhr": {
+      "begins": "12:10 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-18": {
+    "fajr": {
+      "begins": "6:39 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:19 AM"
+    },
+    "dhuhr": {
+      "begins": "12:10 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-19": {
+    "fajr": {
+      "begins": "6:39 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:19 AM"
+    },
+    "dhuhr": {
+      "begins": "12:11 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:56 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:47 PM",
+      "jamaat": "3:47 PM"
+    },
+    "isha": {
+      "begins": "5:07 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-20": {
+    "fajr": {
+      "begins": "6:40 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:20 AM"
+    },
+    "dhuhr": {
+      "begins": "12:11 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:57 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:48 PM",
+      "jamaat": "3:48 PM"
+    },
+    "isha": {
+      "begins": "5:08 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-21": {
+    "fajr": {
+      "begins": "6:40 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:20 AM"
+    },
+    "dhuhr": {
+      "begins": "12:12 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:57 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:48 PM",
+      "jamaat": "3:48 PM"
+    },
+    "isha": {
+      "begins": "5:08 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-22": {
+    "fajr": {
+      "begins": "6:41 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:21 AM"
+    },
+    "dhuhr": {
+      "begins": "12:12 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:58 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:49 PM",
+      "jamaat": "3:49 PM"
+    },
+    "isha": {
+      "begins": "5:09 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-23": {
+    "fajr": {
+      "begins": "6:41 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:21 AM"
+    },
+    "dhuhr": {
+      "begins": "12:13 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:58 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:49 PM",
+      "jamaat": "3:49 PM"
+    },
+    "isha": {
+      "begins": "5:09 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-24": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:13 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "1:59 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:50 PM",
+      "jamaat": "3:50 PM"
+    },
+    "isha": {
+      "begins": "5:10 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-25": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:14 PM",
+      "jamaat": "12:30 PM"
+    },
+    "asr": {
+      "begins": "1:59 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:51 PM",
+      "jamaat": "3:51 PM"
+    },
+    "isha": {
+      "begins": "5:11 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-26": {
+    "fajr": {
+      "begins": "6:42 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:22 AM"
+    },
+    "dhuhr": {
+      "begins": "12:14 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:00 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:51 PM",
+      "jamaat": "3:51 PM"
+    },
+    "isha": {
+      "begins": "5:11 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-27": {
+    "fajr": {
+      "begins": "6:43 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:23 AM"
+    },
+    "dhuhr": {
+      "begins": "12:15 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:01 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:52 PM",
+      "jamaat": "3:52 PM"
+    },
+    "isha": {
+      "begins": "5:12 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-28": {
+    "fajr": {
+      "begins": "6:43 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:23 AM"
+    },
+    "dhuhr": {
+      "begins": "12:15 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:02 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:53 PM",
+      "jamaat": "3:53 PM"
+    },
+    "isha": {
+      "begins": "5:13 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-29": {
+    "fajr": {
+      "begins": "6:43 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:23 AM"
+    },
+    "dhuhr": {
+      "begins": "12:16 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:03 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:54 PM",
+      "jamaat": "3:54 PM"
+    },
+    "isha": {
+      "begins": "5:14 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-30": {
+    "fajr": {
+      "begins": "6:43 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:23 AM"
+    },
+    "dhuhr": {
+      "begins": "12:16 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:04 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:55 PM",
+      "jamaat": "3:55 PM"
+    },
+    "isha": {
+      "begins": "5:15 PM",
+      "jamaat": "8:00 PM"
+    }
+  },
+  "2026-12-31": {
+    "fajr": {
+      "begins": "6:43 AM",
+      "jamaat": "7:00 AM"
+    },
+    "sunrise": {
+      "begins": "8:23 AM"
+    },
+    "dhuhr": {
+      "begins": "12:17 PM",
+      "jamaat": "12:45 PM"
+    },
+    "asr": {
+      "begins": "2:05 PM",
+      "jamaat": "2:15 PM"
+    },
+    "maghrib": {
+      "begins": "3:56 PM",
+      "jamaat": "3:56 PM"
+    },
+    "isha": {
+      "begins": "5:16 PM",
+      "jamaat": "8:00 PM"
+    }
+  }
+}
